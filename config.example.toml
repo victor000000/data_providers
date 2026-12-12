@@ -1,0 +1,15 @@
+# Copy to config.local.toml, or set DATA_PROVIDERS_HOME.
+# Relative paths resolve against this configuration file.
+[storage]
+home = "./runtime"
+
+# Broker account identifiers used by the trading loaders. Keep real values only in
+# config.local.toml (git-ignored) or DATA_PROVIDERS_ACCOUNT_<NAME> environment variables.
+[accounts]
+ibkr = "<IBKR account>"
+schwab = "<Schwab account as exported, e.g. 12345678SCHW>"
+cn_futures = "<mainland futures account>"
+
+[paths]
+# Mounted Windows folder holding the broker trading-log exports.
+trading_logs_dir = "/mnt/c/Users/<windows-user>/Documents/trading_logs"

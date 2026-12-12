@@ -1,0 +1,23 @@
+./scripts/native.sh python -m pytest -q
+.............................................................. [  8%]
+........................................................................ [ 19%]
+.............................................................. [ 28%]
+........................................................................ [ 38%]
+................................................................... [ 47%]
+..................................................................... [ 57%]
+........................................................................ [ 68%]
+........................................................................ [ 78%]
+........................................................................ [ 88%]
+........................................................................ [ 98%]
+.......                                                                  [100%]
+=============================== warnings summary ===============================
+.venv-native/lib/python3.14/site-packages/py_mini_racer/py_mini_racer.py:356
+  /home/vic/data_providers/.venv-native/lib/python3.14/site-packages/py_mini_racer/py_mini_racer.py:356: DeprecationWarning: Due to '_pack_', the 'ArrayBufferByte' Structure will use memory layout compatible with MSVC (Windows). If this is intended, set _layout_ to 'ms'. The implicit default is deprecated and slated to become an error in Python 3.19.
+    class ArrayBufferByte(ctypes.Structure):
+
+tests/extracted/datasources/test_source_rank.py::TestRank::test_the_fetch_module_agrees_with_this_table
+  /home/vic/data_providers/.venv-native/lib/python3.14/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+    warnings.warn(  # deprecated in 14.0 - 2024-11-09
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+699 passed, 2 warnings, 28 subtests passed in 27.31s

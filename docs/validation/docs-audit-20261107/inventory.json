@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-07",
+  "source_variant": "native workspace",
+  "records": [
+    {
+      "path": "README.md",
+      "disposition": "canonical reviewed",
+      "sha256": "3d7bfd540ff4460f1b159fcefbb6559e3d033026aacdc8b03210e30d12e8842f"
+    },
+    {
+      "path": "AGENTS.md",
+      "disposition": "authoritative instructions read and preserved",
+      "sha256": "20dc8aec7427497095ba003561ea32737d7f629eb442a4f5e695f38d76d5767e"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "disposition": "canonical reviewed",
+      "sha256": "d7e52432c80917c0ad50835af20be4623cba3cdf1f37b9fadd2a937ee940c044"
+    },
+    {
+      "path": "docs/BRAIN_VALUES.md",
+      "disposition": "canonical reviewed",
+      "sha256": "e0b59a8f94b43bbd8c0ab22bcb2e367ea6757bc237d8ec0f8247b50ceda6aaeb"
+    },
+    {
+      "path": "docs/CI.md",
+      "disposition": "canonical reviewed",
+      "sha256": "672e01d6b58b4b2c8cb7ac2fa36735b216e829675c5cc0e7e257a3796c5ae8de"
+    },
+    {
+      "path": "docs/CLI_REFERENCE.md",
+      "disposition": "canonical reviewed",
+      "sha256": "d52f6ce235f3227c848306fd2eb2e1743cfdf65ca22ccaa4b17e8baeb36f22e9"
+    },
+    {
+      "path": "docs/CONFIGURATION.md",
+      "disposition": "canonical reviewed",
+      "sha256": "091c2a71b7ecc6883ec3e4ea8c41b502fb2e606e0efa5d6fe29303696c9580c7"
+    },
+    {
+      "path": "docs/DAILY_INDICATORS.md",
+      "disposition": "canonical reviewed",
+      "sha256": "8a93862a892d4f8e631c8b0143d295ee445da7f6cc4ccaa2dcf471d4c3f16374"
+    },
+    {
+      "path": "docs/DATASETS.md",
+      "disposition": "canonical reviewed",
+      "sha256": "f821be00f5191e466176b4ab9fb8d39e7637f36e7ae685121e9b19d32d6b26a3"
+    },
+    {
+      "path": "docs/DATA_ACCESS.md",
+      "disposition": "canonical reviewed",
+      "sha256": "8b152fdc8953de7f0f3c9592c73029841ed3c4bc8ad15061df9799a2e15b232c"
+    },
+    {
+      "path": "docs/DATA_PROVENANCE.md",
+      "disposition": "canonical reviewed",
+      "sha256": "2c50cba8f836687ea8a4362694b8cf5fd5b53018bf4cf46060755d6f7542d4c2"
+    },
+    {
+      "path": "docs/DEVELOPMENT.md",
+      "disposition": "canonical reviewed",
+      "sha256": "aa2e061cde895840bd1f7498f2d79f71fb646a406cad1a03fe2a610b718cb441"
+    },
+    {
+      "path": "docs/DOCKER.md",
+      "disposition": "canonical reviewed",
+      "sha256": "62c2193513fab141837eab260fd2c096904bdd94e67b6016e9f1bec8391b718f"
+    },
+    {
+      "path": "docs/DOC_REVIEW_20261021.md",
+      "disposition": "historical preserved",
+      "sha256": "61545192451779f199750e5d47a57be47c22d6e57afef34058139d5372a91822"
+    },
+    {
+      "path": "docs/DOC_REVIEW_20261031.md",
+      "disposition": "historical preserved",
+      "sha256": "b6666a8d49008c0dc4eea823f2ddd901d00f3cf03dbe6cbeaf27ffa0714ed162"
+    },
+    {
+      "path": "docs/DOC_REVIEW_20261107.md",
+      "disposition": "canonical reviewed",
+      "sha256": "86620b40ff7a76021e5cb17b012f8e81971241db9acf2dbcd0c6cc93a057bf05"
+    },
+    {
+      "path": "docs/EVIDENCE.md",
+      "disposition": "canonical reviewed",
+      "sha256": "9c2fc684b3f89a51c3fa6aa0f19287c0c33ac5e8a8b78ce473133079588baa35"
+    },
+    {
+      "path": "docs/HANDOVER.md",
+      "disposition": "canonical reviewed",
+      "sha256": "e7388500cca01f32b309989e1fe39d051576061ec317431950acb78f2d6dbb8d"
+    },
+    {
+      "path": "docs/HISTORICAL_OPTIONS.md",
+      "disposition": "canonical reviewed",
+      "sha256": "b45d7286e49c65767fdb19f87baf6dbe01c1a4cb3bfa0e6f784f951e9d58b024"
+    },
+    {
+      "path": "docs/MAINTENANCE.md",
+      "disposition": "canonical reviewed",
+      "sha256": "c21e44a1c81252238af8070e9bd1125db51f19dfbe34ae285a75cb4879a224f5"
+    },
+    {
+      "path": "docs/MIGRATION.md",
+      "disposition": "canonical reviewed",
+      "sha256": "671c861753aa20e79b56ccf0f8ddc0cc7f53e4281605efa90ada6495984716e7"
+    },
+    {
+      "path": "docs/NATIVE.md",
+      "disposition": "canonical reviewed",
+      "sha256": "53282d629db210dce48ef36f6de3eeb1469df99d5a861c6a7b734760c8c69c1d"
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "disposition": "canonical reviewed",
+      "sha256": "4e0299bd3f61f13a48d3a08eb7202a2914d6abf0672fa69e21d7d5c0436a00c2"
+    },
+    {
+      "path": "docs/PROVIDERS.md",
+      "disposition": "canonical reviewed",
+      "sha256": "ed47722a64e27b2c8b66e48da7ac94ca3437ac82451a88396e3a8d51c0f6413a"
+    },
+    {
+      "path": "docs/READINESS.md",
+      "disposition": "canonical reviewed",
+      "sha256": "9f5b03affcc89f2c200793a9f821e88242a97aced9e80778006b912e841eeed6"
+    },
+    {
+      "path": "docs/README.md",
+      "disposition": "canonical reviewed",
+      "sha256": "6473191970874f7ef64478ee044b82e9ee465369cfa372c73507fdffda24eb31"
+    },
+    {
+      "path": "docs/V02_DESIGN.md",
+      "disposition": "canonical reviewed",
+      "sha256": "54ecacd3887fd1d9aa2bd3fa150d424780c51325af86d83a16f8aab9429e8d81"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "disposition": "canonical reviewed",
+      "sha256": "0c22ecbef8b8534e36c7375d4b566e01aad613003c5c15fbaa799d9e81f8f3ee"
+    },
+    {
+      "path": "docs/requirements/README.md",
+      "disposition": "canonical reviewed",
+      "sha256": "860618eeba0015025f1fb15aef42074805d3c53d76fa725713c9acb1e6d6ed65"
+    }
+  ],
+  "nested_historical_markdown": {
+    "archive_count": 1,
+    "private_requirement_count": 62,
+    "disposition": "inventoried; historical content preserved; no semantic revalidation or source requests"
+  },
+  "excluded": "third-party vendor docs, private raw receipts/config/account data, runtime artifacts, external URLs",
+  "checks": "scripts/check_docs.py --cli; DOC_REVIEW_20261107.md defines exact scope"
+}

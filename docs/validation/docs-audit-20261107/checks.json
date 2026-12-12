@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-07",
+  "source_variant": "native workspace",
+  "doc_check_scope": {
+    "canonical_guides": 26,
+    "catalog_rows": 54,
+    "all_cli_help": true,
+    "errors": []
+  },
+  "full_suite": "706 passed, 2 warnings, 28 subtests passed in 20.89s",
+  "focused_doc_tests": "3 passed",
+  "lint": "passed: scripts/check_docs.py tests/test_docs_check.py",
+  "publication_build": "wheel and sdist succeeded during this documentation phase",
+  "hosted_ci": "pending serialized publisher and terminal exact-SHA acceptance; not established locally",
+  "log_sha256": {
+    "docs_check": "ba7ecde7825c00cb2f1fa6078e06ce5be9a957b35fb37809fa5633cc93a2a4b8",
+    "full_suite": "2be0fbb692304d6310223f34d253b7565e32d4dc74f65a30f1ea3d87f5c44e31"
+  },
+  "limits": "Offline canonical checks only; no runtime health, live data coverage, vendor URLs or economic validation"
+}

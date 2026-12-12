@@ -1,0 +1,1228 @@
+UV_PYTHON_INSTALL_DIR="/home/vic/data_providers/.python-native" uv build --python .venv-native/bin/python
+Building source distribution...
+running egg_info
+writing data_providers.egg-info/PKG-INFO
+writing dependency_links to data_providers.egg-info/dependency_links.txt
+writing entry points to data_providers.egg-info/entry_points.txt
+writing requirements to data_providers.egg-info/requires.txt
+writing top-level names to data_providers.egg-info/top_level.txt
+reading manifest file 'data_providers.egg-info/SOURCES.txt'
+writing manifest file 'data_providers.egg-info/SOURCES.txt'
+running sdist
+running egg_info
+writing data_providers.egg-info/PKG-INFO
+writing dependency_links to data_providers.egg-info/dependency_links.txt
+writing entry points to data_providers.egg-info/entry_points.txt
+writing requirements to data_providers.egg-info/requires.txt
+writing top-level names to data_providers.egg-info/top_level.txt
+reading manifest file 'data_providers.egg-info/SOURCES.txt'
+writing manifest file 'data_providers.egg-info/SOURCES.txt'
+running check
+creating data_providers-0.2.0.dev0
+creating data_providers-0.2.0.dev0/data_providers
+creating data_providers-0.2.0.dev0/data_providers.egg-info
+creating data_providers-0.2.0.dev0/data_providers/compute
+creating data_providers-0.2.0.dev0/data_providers/data
+creating data_providers-0.2.0.dev0/data_providers/data/schema
+creating data_providers-0.2.0.dev0/data_providers/data/staging
+creating data_providers-0.2.0.dev0/data_providers/jobs
+creating data_providers-0.2.0.dev0/data_providers/jobs/audit
+creating data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+creating data_providers-0.2.0.dev0/data_providers/jobs/history
+creating data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+creating data_providers-0.2.0.dev0/data_providers/jobs/trades
+creating data_providers-0.2.0.dev0/data_providers/ops
+creating data_providers-0.2.0.dev0/data_providers/providers
+creating data_providers-0.2.0.dev0/data_providers/seed
+creating data_providers-0.2.0.dev0/data_providers/shared
+creating data_providers-0.2.0.dev0/data_providers/warehouse
+creating data_providers-0.2.0.dev0/data_providers/web_ops
+creating data_providers-0.2.0.dev0/tests
+copying files to data_providers-0.2.0.dev0...
+copying README.md -> data_providers-0.2.0.dev0
+copying pyproject.toml -> data_providers-0.2.0.dev0
+copying data_providers/__init__.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/__main__.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/catalog.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/cli.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/client.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/credentials.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/initialize.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/lake.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/maintenance.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/provenance.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/readiness.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/runtime.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers/server.py -> data_providers-0.2.0.dev0/data_providers
+copying data_providers.egg-info/PKG-INFO -> data_providers-0.2.0.dev0/data_providers.egg-info
+copying data_providers.egg-info/SOURCES.txt -> data_providers-0.2.0.dev0/data_providers.egg-info
+copying data_providers.egg-info/dependency_links.txt -> data_providers-0.2.0.dev0/data_providers.egg-info
+copying data_providers.egg-info/entry_points.txt -> data_providers-0.2.0.dev0/data_providers.egg-info
+copying data_providers.egg-info/requires.txt -> data_providers-0.2.0.dev0/data_providers.egg-info
+copying data_providers.egg-info/top_level.txt -> data_providers-0.2.0.dev0/data_providers.egg-info
+copying data_providers/compute/__init__.py -> data_providers-0.2.0.dev0/data_providers/compute
+copying data_providers/compute/bs.py -> data_providers-0.2.0.dev0/data_providers/compute
+copying data_providers/data/__init__.py -> data_providers-0.2.0.dev0/data_providers/data
+copying data_providers/data/clock.py -> data_providers-0.2.0.dev0/data_providers/data
+copying data_providers/data/db.py -> data_providers-0.2.0.dev0/data_providers/data
+copying data_providers/data/symbols.py -> data_providers-0.2.0.dev0/data_providers/data
+copying data_providers/data/schema/__init__.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/broker_costs.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/broker_snapshots.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/cn.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/cn_equities.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/cn_option_contracts.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/cn_products.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/futures.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/fx.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/history.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/indicators.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/log.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/option_research.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/reference.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/reference_rates.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/schema/risk_snapshots.py -> data_providers-0.2.0.dev0/data_providers/data/schema
+copying data_providers/data/staging/__init__.py -> data_providers-0.2.0.dev0/data_providers/data/staging
+copying data_providers/data/staging/download_guard.py -> data_providers-0.2.0.dev0/data_providers/data/staging
+copying data_providers/data/staging/merge_staging.py -> data_providers-0.2.0.dev0/data_providers/data/staging
+copying data_providers/jobs/__init__.py -> data_providers-0.2.0.dev0/data_providers/jobs
+copying data_providers/jobs/audit/__init__.py -> data_providers-0.2.0.dev0/data_providers/jobs/audit
+copying data_providers/jobs/audit/brain_inventory.py -> data_providers-0.2.0.dev0/data_providers/jobs/audit
+copying data_providers/jobs/audit/check_duplicates.py -> data_providers-0.2.0.dev0/data_providers/jobs/audit
+copying data_providers/jobs/audit/iv_sessions.py -> data_providers-0.2.0.dev0/data_providers/jobs/audit
+copying data_providers/jobs/audit/publish_futures_catalog.py -> data_providers-0.2.0.dev0/data_providers/jobs/audit
+copying data_providers/jobs/audit/run_local_us_continuation_20261023.py -> data_providers-0.2.0.dev0/data_providers/jobs/audit
+copying data_providers/jobs/audit/us_futures_options.py -> data_providers-0.2.0.dev0/data_providers/jobs/audit
+copying data_providers/jobs/audit/utc_repair.py -> data_providers-0.2.0.dev0/data_providers/jobs/audit
+copying data_providers/jobs/data_ops/__init__.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/backfill_cn_expiry.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/backfill_us_window.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_calendar_events.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_equity_events.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_reference.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_symbol_map.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_universe.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/check_and_save_marks.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/cn_contract.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/cn_expiry.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/cn_frame_store.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_add_indexes.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_add_log_keys.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_migrate_v2.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_restore_pks.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_split_cn.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_split_market_history.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/deliver_capitalization.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/download_cn_option_bars.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/download_fill_contracts.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/download_minute_bars.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/download_option_minutes_grid.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_cn_products.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_extended_hours_prices.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_fundamentals.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_ibkr_flex.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_tws_account.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fill_underlying_minutes.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/merge_fill_minutes.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/migrate_akshare_staging.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/prune_us_daily_duplicates.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/rebuild_atm_summaries.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/symbol_map_report.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/tws_watch_and_sweep.py -> data_providers-0.2.0.dev0/data_providers/jobs/data_ops
+copying data_providers/jobs/history/__init__.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/atm_smile_memory.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/build_cn_futures.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/build_etf_universe.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/build_iv_history_cn.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/build_iv_history_cn_bulk.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/build_iv_history_cn_solver.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/build_iv_history_cn_venue.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/build_option_flow.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/calculate_daily_pv.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/download_atm_iv.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/download_cn_option_bars.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/download_option_bars.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/ensure_volatility_prices.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/fetch_iv_history_ibkr.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/fetch_screen_futu.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/futures_store.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/ibkr_iv_anchor.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/ibkr_iv_request.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/import_cboe_settlements.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/import_theta_intraday_greeks.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_catalogs.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cfe_catalog.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cn_catalog.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cn_etf.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cn_futures.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cn_option_history.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_option_research_sample.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_us_futures.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_vix.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/option_bar_append.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/option_root_history.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/option_spots.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/option_universe.py -> data_providers-0.2.0.dev0/data_providers/jobs/history
+copying data_providers/jobs/history/cn_iv/__init__.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/bars.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/calendar.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/chains.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/contracts.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/dump.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/fetch.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/frames.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/product.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/solve.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/underlying.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/venue.py -> data_providers-0.2.0.dev0/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/trades/__init__.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/archive_exports.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/backfill_us_spots.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/backfill_us_window.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/broker_receipts.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/capture_exports.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/cn_minute_store.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/cn_ticks.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/cn_trade_window.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/download_fill_contracts.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/fetch_cn_options.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/fetch_ibkr_flex.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/fetch_tws_executions.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/fetch_tws_ibkr.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/ibkr_order_collector.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/import_cn_tracker.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/journal_fields.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/journal_snapshots.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_cn_settlements.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_ibkr_activity.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_ibkr_flex.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_journal.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_qsqh_orders.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_schwab_account.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_schwab_csv.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_schwab_orders.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_schwab_transactions.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/parse_log.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/position_costs.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/reconcile_fills.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/record_trade.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/record_trade_cn.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/refresh_schwab.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/scan_inputs.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_account_book.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_account_parse.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_clock.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_clock_batch.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_export_snapshot.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_report.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_statement.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_writes.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/seed_cboe.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/seed_fills.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/snapshot_chain.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/source_dirs.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/jobs/trades/spots_from_archive.py -> data_providers-0.2.0.dev0/data_providers/jobs/trades
+copying data_providers/ops/__init__.py -> data_providers-0.2.0.dev0/data_providers/ops
+copying data_providers/ops/adaptive_sweep.py -> data_providers-0.2.0.dev0/data_providers/ops
+copying data_providers/ops/shard_control.py -> data_providers-0.2.0.dev0/data_providers/ops
+copying data_providers/ops/shard_lib.py -> data_providers-0.2.0.dev0/data_providers/ops
+copying data_providers/ops/shard_link.py -> data_providers-0.2.0.dev0/data_providers/ops
+copying data_providers/ops/shard_state.py -> data_providers-0.2.0.dev0/data_providers/ops
+copying data_providers/providers/__init__.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/alpaca_http.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/cboe_futures.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/cn_etf.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/cn_live_chain.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/cn_positions.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/cn_workspace.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/czce.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/ibkr_bounded_history.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/ibkr_history_errors.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/ibkr_option_data.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/ibmarks.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/interactive_ibkr.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/interactive_massive.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/interactive_options.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/interactive_reference.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/interactive_underlying.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/massive.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/massive_futures.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/nasdaq.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/option_quote.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/retained_midpoint.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/sina_futures.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/source_rank.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/szse_contracts.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/theta_history.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/theta_scheduler.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/thetadata.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/tws.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/us_option_data.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/providers/yahoo_session.py -> data_providers-0.2.0.dev0/data_providers/providers
+copying data_providers/seed/__init__.py -> data_providers-0.2.0.dev0/data_providers/seed
+copying data_providers/seed/data_universe_tier1.txt -> data_providers-0.2.0.dev0/data_providers/seed
+copying data_providers/seed/ibkr_iv_universe.txt -> data_providers-0.2.0.dev0/data_providers/seed
+copying data_providers/seed/ibkr_iv_universe_scoped.txt -> data_providers-0.2.0.dev0/data_providers/seed
+copying data_providers/seed/option_root_history.csv -> data_providers-0.2.0.dev0/data_providers/seed
+copying data_providers/seed/symbol_map.csv -> data_providers-0.2.0.dev0/data_providers/seed
+copying data_providers/seed/universe_download.txt -> data_providers-0.2.0.dev0/data_providers/seed
+copying data_providers/seed/universe_top1000.txt -> data_providers-0.2.0.dev0/data_providers/seed
+copying data_providers/seed/volatility_etps.csv -> data_providers-0.2.0.dev0/data_providers/seed
+copying data_providers/shared/__init__.py -> data_providers-0.2.0.dev0/data_providers/shared
+copying data_providers/shared/files.py -> data_providers-0.2.0.dev0/data_providers/shared
+copying data_providers/shared/helpguard.py -> data_providers-0.2.0.dev0/data_providers/shared
+copying data_providers/shared/net.py -> data_providers-0.2.0.dev0/data_providers/shared
+copying data_providers/shared/progress.py -> data_providers-0.2.0.dev0/data_providers/shared
+copying data_providers/shared/ratelimit.py -> data_providers-0.2.0.dev0/data_providers/shared
+copying data_providers/shared/rates.py -> data_providers-0.2.0.dev0/data_providers/shared
+copying data_providers/warehouse/10_fetch_sources.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/15_fetch_etf_liquidity.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/20_build_membership.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/21_reconcile_russell.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/22_resolve_russell_overlap.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/25_merge_external_lists.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/30_download_missing.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/35_refresh_tail.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/35b_refresh_tail_nasdaq.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/36_refetch_symbols.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/37_fetch_actions.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/38_trim_zero_rows.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/39_drop_inconsistent_rows.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/40_fetch_spare.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/45_repair_truncated.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/50_checklist.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/60_build_database.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/70_export.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/80_crosscheck.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/90_extract_edgar_holdings.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/95_compare_sources.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/96_verify_prices.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/__init__.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/config.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/djia_names.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/etf_liquidity.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/helpguard.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/warehouse/price_csv.py -> data_providers-0.2.0.dev0/data_providers/warehouse
+copying data_providers/web_ops/__init__.py -> data_providers-0.2.0.dev0/data_providers/web_ops
+copying data_providers/web_ops/health.py -> data_providers-0.2.0.dev0/data_providers/web_ops
+copying data_providers/web_ops/health_sources.py -> data_providers-0.2.0.dev0/data_providers/web_ops
+copying data_providers/web_ops/jobs.py -> data_providers-0.2.0.dev0/data_providers/web_ops
+copying data_providers/web_ops/runner.py -> data_providers-0.2.0.dev0/data_providers/web_ops
+copying data_providers/web_ops/state.py -> data_providers-0.2.0.dev0/data_providers/web_ops
+copying data_providers/web_ops/status.py -> data_providers-0.2.0.dev0/data_providers/web_ops
+copying tests/test_architecture.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_archive_exports.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_brain_inventory.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_capitalization.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_catalog_resume.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_cboe_settlements_import.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_cn_etf.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_cn_frame_store.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_cn_tracker.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_czce_expiry_inclusive.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_czce_numeric_format.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_czce_transport.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_daily_pv.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_delivery.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_fill_minute_merge.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_futures.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_fx_observations.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_ibkr_bounded_history.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_ibkr_farm_readiness.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_ibkr_history_errors.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_initialize.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_interactive_ibkr.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_interactive_ibkr_reader.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_interactive_live.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_interactive_massive.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_interactive_options.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_interactive_reference.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_intraday_greeks_import.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_iv_sessions.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_lake.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_maintenance.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_massive_futures_cache.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_native_environment.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_option_bar_append.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_option_research.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_provenance.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_readiness.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_receipts.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_reference_rates.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_retained_midpoint.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_runtime_paths.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_schwab_export_snapshot.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_schwab_weekly_snapshot.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_symbol_translation.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_szse_contracts.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_theta_expiration_receipts.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_theta_scheduler.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_trade_input_scan.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_tws_execution_fee.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_tws_live_account.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_web_health.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_web_ops.py -> data_providers-0.2.0.dev0/tests
+copying tests/test_web_runner.py -> data_providers-0.2.0.dev0/tests
+Writing data_providers-0.2.0.dev0/setup.cfg
+Creating tar archive
+removing 'data_providers-0.2.0.dev0' (and everything under it)
+Building wheel from source distribution...
+running egg_info
+writing data_providers.egg-info/PKG-INFO
+writing dependency_links to data_providers.egg-info/dependency_links.txt
+writing entry points to data_providers.egg-info/entry_points.txt
+writing requirements to data_providers.egg-info/requires.txt
+writing top-level names to data_providers.egg-info/top_level.txt
+reading manifest file 'data_providers.egg-info/SOURCES.txt'
+writing manifest file 'data_providers.egg-info/SOURCES.txt'
+running bdist_wheel
+running build
+running build_py
+creating build/lib/data_providers
+copying data_providers/__init__.py -> build/lib/data_providers
+copying data_providers/readiness.py -> build/lib/data_providers
+copying data_providers/cli.py -> build/lib/data_providers
+copying data_providers/server.py -> build/lib/data_providers
+copying data_providers/provenance.py -> build/lib/data_providers
+copying data_providers/__main__.py -> build/lib/data_providers
+copying data_providers/maintenance.py -> build/lib/data_providers
+copying data_providers/credentials.py -> build/lib/data_providers
+copying data_providers/initialize.py -> build/lib/data_providers
+copying data_providers/lake.py -> build/lib/data_providers
+copying data_providers/runtime.py -> build/lib/data_providers
+copying data_providers/client.py -> build/lib/data_providers
+copying data_providers/catalog.py -> build/lib/data_providers
+creating build/lib/data_providers/seed
+copying data_providers/seed/__init__.py -> build/lib/data_providers/seed
+creating build/lib/data_providers/warehouse
+copying data_providers/warehouse/40_fetch_spare.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/35b_refresh_tail_nasdaq.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/60_build_database.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/45_repair_truncated.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/__init__.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/80_crosscheck.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/35_refresh_tail.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/90_extract_edgar_holdings.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/21_reconcile_russell.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/25_merge_external_lists.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/djia_names.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/config.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/36_refetch_symbols.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/39_drop_inconsistent_rows.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/38_trim_zero_rows.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/30_download_missing.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/10_fetch_sources.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/95_compare_sources.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/50_checklist.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/etf_liquidity.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/37_fetch_actions.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/15_fetch_etf_liquidity.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/helpguard.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/20_build_membership.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/price_csv.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/96_verify_prices.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/70_export.py -> build/lib/data_providers/warehouse
+copying data_providers/warehouse/22_resolve_russell_overlap.py -> build/lib/data_providers/warehouse
+creating build/lib/data_providers/shared
+copying data_providers/shared/__init__.py -> build/lib/data_providers/shared
+copying data_providers/shared/rates.py -> build/lib/data_providers/shared
+copying data_providers/shared/ratelimit.py -> build/lib/data_providers/shared
+copying data_providers/shared/progress.py -> build/lib/data_providers/shared
+copying data_providers/shared/helpguard.py -> build/lib/data_providers/shared
+copying data_providers/shared/files.py -> build/lib/data_providers/shared
+copying data_providers/shared/net.py -> build/lib/data_providers/shared
+creating build/lib/data_providers/ops
+copying data_providers/ops/shard_link.py -> build/lib/data_providers/ops
+copying data_providers/ops/__init__.py -> build/lib/data_providers/ops
+copying data_providers/ops/shard_state.py -> build/lib/data_providers/ops
+copying data_providers/ops/shard_control.py -> build/lib/data_providers/ops
+copying data_providers/ops/adaptive_sweep.py -> build/lib/data_providers/ops
+copying data_providers/ops/shard_lib.py -> build/lib/data_providers/ops
+creating build/lib/data_providers/web_ops
+copying data_providers/web_ops/health_sources.py -> build/lib/data_providers/web_ops
+copying data_providers/web_ops/__init__.py -> build/lib/data_providers/web_ops
+copying data_providers/web_ops/runner.py -> build/lib/data_providers/web_ops
+copying data_providers/web_ops/jobs.py -> build/lib/data_providers/web_ops
+copying data_providers/web_ops/status.py -> build/lib/data_providers/web_ops
+copying data_providers/web_ops/state.py -> build/lib/data_providers/web_ops
+copying data_providers/web_ops/health.py -> build/lib/data_providers/web_ops
+creating build/lib/data_providers/data
+copying data_providers/data/__init__.py -> build/lib/data_providers/data
+copying data_providers/data/symbols.py -> build/lib/data_providers/data
+copying data_providers/data/clock.py -> build/lib/data_providers/data
+copying data_providers/data/db.py -> build/lib/data_providers/data
+creating build/lib/data_providers/providers
+copying data_providers/providers/interactive_underlying.py -> build/lib/data_providers/providers
+copying data_providers/providers/interactive_ibkr.py -> build/lib/data_providers/providers
+copying data_providers/providers/ibmarks.py -> build/lib/data_providers/providers
+copying data_providers/providers/cn_live_chain.py -> build/lib/data_providers/providers
+copying data_providers/providers/ibkr_history_errors.py -> build/lib/data_providers/providers
+copying data_providers/providers/__init__.py -> build/lib/data_providers/providers
+copying data_providers/providers/ibkr_option_data.py -> build/lib/data_providers/providers
+copying data_providers/providers/cn_etf.py -> build/lib/data_providers/providers
+copying data_providers/providers/source_rank.py -> build/lib/data_providers/providers
+copying data_providers/providers/alpaca_http.py -> build/lib/data_providers/providers
+copying data_providers/providers/massive.py -> build/lib/data_providers/providers
+copying data_providers/providers/cboe_futures.py -> build/lib/data_providers/providers
+copying data_providers/providers/nasdaq.py -> build/lib/data_providers/providers
+copying data_providers/providers/interactive_reference.py -> build/lib/data_providers/providers
+copying data_providers/providers/czce.py -> build/lib/data_providers/providers
+copying data_providers/providers/tws.py -> build/lib/data_providers/providers
+copying data_providers/providers/theta_history.py -> build/lib/data_providers/providers
+copying data_providers/providers/ibkr_bounded_history.py -> build/lib/data_providers/providers
+copying data_providers/providers/thetadata.py -> build/lib/data_providers/providers
+copying data_providers/providers/massive_futures.py -> build/lib/data_providers/providers
+copying data_providers/providers/szse_contracts.py -> build/lib/data_providers/providers
+copying data_providers/providers/interactive_massive.py -> build/lib/data_providers/providers
+copying data_providers/providers/retained_midpoint.py -> build/lib/data_providers/providers
+copying data_providers/providers/interactive_options.py -> build/lib/data_providers/providers
+copying data_providers/providers/theta_scheduler.py -> build/lib/data_providers/providers
+copying data_providers/providers/cn_positions.py -> build/lib/data_providers/providers
+copying data_providers/providers/yahoo_session.py -> build/lib/data_providers/providers
+copying data_providers/providers/us_option_data.py -> build/lib/data_providers/providers
+copying data_providers/providers/option_quote.py -> build/lib/data_providers/providers
+copying data_providers/providers/cn_workspace.py -> build/lib/data_providers/providers
+copying data_providers/providers/sina_futures.py -> build/lib/data_providers/providers
+creating build/lib/data_providers/compute
+copying data_providers/compute/__init__.py -> build/lib/data_providers/compute
+copying data_providers/compute/bs.py -> build/lib/data_providers/compute
+creating build/lib/data_providers/jobs
+copying data_providers/jobs/__init__.py -> build/lib/data_providers/jobs
+creating build/lib/data_providers/data/staging
+copying data_providers/data/staging/merge_staging.py -> build/lib/data_providers/data/staging
+copying data_providers/data/staging/__init__.py -> build/lib/data_providers/data/staging
+copying data_providers/data/staging/download_guard.py -> build/lib/data_providers/data/staging
+creating build/lib/data_providers/data/schema
+copying data_providers/data/schema/cn_equities.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/reference.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/indicators.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/broker_snapshots.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/option_research.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/futures.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/__init__.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/cn_products.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/cn.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/reference_rates.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/broker_costs.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/risk_snapshots.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/log.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/fx.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/cn_option_contracts.py -> build/lib/data_providers/data/schema
+copying data_providers/data/schema/history.py -> build/lib/data_providers/data/schema
+creating build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/backfill_us_window.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fill_underlying_minutes.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_add_indexes.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/check_and_save_marks.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/deliver_capitalization.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/__init__.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/merge_fill_minutes.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/tws_watch_and_sweep.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_fundamentals.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/download_fill_contracts.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/download_minute_bars.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_universe.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/prune_us_daily_duplicates.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_symbol_map.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_calendar_events.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/migrate_akshare_staging.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_reference.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/backfill_cn_expiry.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/cn_frame_store.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_split_market_history.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/symbol_map_report.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/download_cn_option_bars.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_split_cn.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_extended_hours_prices.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/rebuild_atm_summaries.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_tws_account.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_add_log_keys.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_cn_products.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/build_equity_events.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/fetch_ibkr_flex.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_restore_pks.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/db_migrate_v2.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/cn_contract.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/download_option_minutes_grid.py -> build/lib/data_providers/jobs/data_ops
+copying data_providers/jobs/data_ops/cn_expiry.py -> build/lib/data_providers/jobs/data_ops
+creating build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/build_iv_history_cn_solver.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/download_option_bars.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/import_theta_intraday_greeks.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/download_atm_iv.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_us_futures.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/fetch_screen_futu.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/__init__.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/atm_smile_memory.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/option_root_history.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/build_iv_history_cn_bulk.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/build_iv_history_cn.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cn_catalog.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/build_option_flow.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/fetch_iv_history_ibkr.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cfe_catalog.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_catalogs.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/ibkr_iv_request.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/option_universe.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/option_bar_append.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cn_futures.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/ensure_volatility_prices.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/build_etf_universe.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/download_cn_option_bars.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/build_iv_history_cn_venue.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/option_spots.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cn_option_history.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/build_cn_futures.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/futures_store.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/import_cboe_settlements.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_vix.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/ibkr_iv_anchor.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/calculate_daily_pv.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_cn_etf.py -> build/lib/data_providers/jobs/history
+copying data_providers/jobs/history/maintain_option_research_sample.py -> build/lib/data_providers/jobs/history
+creating build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/parse_log.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/broker_receipts.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/backfill_us_window.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/position_costs.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/record_trade_cn.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/fetch_tws_ibkr.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/journal_snapshots.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/seed_cboe.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/spots_from_archive.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_export_snapshot.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/refresh_schwab.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/seed_fills.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/__init__.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_account_book.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_qsqh_orders.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/download_fill_contracts.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/scan_inputs.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_account_parse.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/cn_ticks.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_cn_settlements.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/cn_minute_store.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_clock_batch.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/cn_trade_window.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_schwab_csv.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/archive_exports.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_report.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/reconcile_fills.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/import_cn_tracker.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/fetch_tws_executions.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_ibkr_activity.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_ibkr_flex.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_statement.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/journal_fields.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/capture_exports.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_schwab_orders.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_clock.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/backfill_us_spots.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/fetch_cn_options.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/ibkr_order_collector.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_schwab_account.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/fetch_ibkr_flex.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/record_trade.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_schwab_transactions.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/schwab_writes.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/load_journal.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/snapshot_chain.py -> build/lib/data_providers/jobs/trades
+copying data_providers/jobs/trades/source_dirs.py -> build/lib/data_providers/jobs/trades
+creating build/lib/data_providers/jobs/audit
+copying data_providers/jobs/audit/check_duplicates.py -> build/lib/data_providers/jobs/audit
+copying data_providers/jobs/audit/__init__.py -> build/lib/data_providers/jobs/audit
+copying data_providers/jobs/audit/utc_repair.py -> build/lib/data_providers/jobs/audit
+copying data_providers/jobs/audit/run_local_us_continuation_20261023.py -> build/lib/data_providers/jobs/audit
+copying data_providers/jobs/audit/brain_inventory.py -> build/lib/data_providers/jobs/audit
+copying data_providers/jobs/audit/publish_futures_catalog.py -> build/lib/data_providers/jobs/audit
+copying data_providers/jobs/audit/iv_sessions.py -> build/lib/data_providers/jobs/audit
+copying data_providers/jobs/audit/us_futures_options.py -> build/lib/data_providers/jobs/audit
+creating build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/calendar.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/solve.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/product.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/__init__.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/underlying.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/bars.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/contracts.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/chains.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/venue.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/frames.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/fetch.py -> build/lib/data_providers/jobs/history/cn_iv
+copying data_providers/jobs/history/cn_iv/dump.py -> build/lib/data_providers/jobs/history/cn_iv
+running egg_info
+writing data_providers.egg-info/PKG-INFO
+writing dependency_links to data_providers.egg-info/dependency_links.txt
+writing entry points to data_providers.egg-info/entry_points.txt
+writing requirements to data_providers.egg-info/requires.txt
+writing top-level names to data_providers.egg-info/top_level.txt
+reading manifest file 'data_providers.egg-info/SOURCES.txt'
+writing manifest file 'data_providers.egg-info/SOURCES.txt'
+copying data_providers/seed/data_universe_tier1.txt -> build/lib/data_providers/seed
+copying data_providers/seed/ibkr_iv_universe.txt -> build/lib/data_providers/seed
+copying data_providers/seed/ibkr_iv_universe_scoped.txt -> build/lib/data_providers/seed
+copying data_providers/seed/option_root_history.csv -> build/lib/data_providers/seed
+copying data_providers/seed/symbol_map.csv -> build/lib/data_providers/seed
+copying data_providers/seed/universe_download.txt -> build/lib/data_providers/seed
+copying data_providers/seed/universe_top1000.txt -> build/lib/data_providers/seed
+copying data_providers/seed/volatility_etps.csv -> build/lib/data_providers/seed
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/data_providers
+creating build/bdist.linux-x86_64/wheel/data_providers/seed
+copying build/lib/data_providers/seed/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/seed
+copying build/lib/data_providers/seed/volatility_etps.csv -> build/bdist.linux-x86_64/wheel/./data_providers/seed
+copying build/lib/data_providers/seed/ibkr_iv_universe.txt -> build/bdist.linux-x86_64/wheel/./data_providers/seed
+copying build/lib/data_providers/seed/symbol_map.csv -> build/bdist.linux-x86_64/wheel/./data_providers/seed
+copying build/lib/data_providers/seed/universe_download.txt -> build/bdist.linux-x86_64/wheel/./data_providers/seed
+copying build/lib/data_providers/seed/ibkr_iv_universe_scoped.txt -> build/bdist.linux-x86_64/wheel/./data_providers/seed
+copying build/lib/data_providers/seed/data_universe_tier1.txt -> build/bdist.linux-x86_64/wheel/./data_providers/seed
+copying build/lib/data_providers/seed/option_root_history.csv -> build/bdist.linux-x86_64/wheel/./data_providers/seed
+copying build/lib/data_providers/seed/universe_top1000.txt -> build/bdist.linux-x86_64/wheel/./data_providers/seed
+creating build/bdist.linux-x86_64/wheel/data_providers/warehouse
+copying build/lib/data_providers/warehouse/40_fetch_spare.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/35b_refresh_tail_nasdaq.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/60_build_database.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/45_repair_truncated.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/80_crosscheck.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/35_refresh_tail.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/90_extract_edgar_holdings.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/21_reconcile_russell.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/25_merge_external_lists.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/djia_names.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/config.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/36_refetch_symbols.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/39_drop_inconsistent_rows.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/38_trim_zero_rows.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/30_download_missing.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/10_fetch_sources.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/95_compare_sources.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/50_checklist.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/etf_liquidity.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/37_fetch_actions.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/15_fetch_etf_liquidity.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/helpguard.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/20_build_membership.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/price_csv.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/96_verify_prices.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/70_export.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+copying build/lib/data_providers/warehouse/22_resolve_russell_overlap.py -> build/bdist.linux-x86_64/wheel/./data_providers/warehouse
+creating build/bdist.linux-x86_64/wheel/data_providers/shared
+copying build/lib/data_providers/shared/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/shared
+copying build/lib/data_providers/shared/rates.py -> build/bdist.linux-x86_64/wheel/./data_providers/shared
+copying build/lib/data_providers/shared/ratelimit.py -> build/bdist.linux-x86_64/wheel/./data_providers/shared
+copying build/lib/data_providers/shared/progress.py -> build/bdist.linux-x86_64/wheel/./data_providers/shared
+copying build/lib/data_providers/shared/helpguard.py -> build/bdist.linux-x86_64/wheel/./data_providers/shared
+copying build/lib/data_providers/shared/files.py -> build/bdist.linux-x86_64/wheel/./data_providers/shared
+copying build/lib/data_providers/shared/net.py -> build/bdist.linux-x86_64/wheel/./data_providers/shared
+creating build/bdist.linux-x86_64/wheel/data_providers/ops
+copying build/lib/data_providers/ops/shard_link.py -> build/bdist.linux-x86_64/wheel/./data_providers/ops
+copying build/lib/data_providers/ops/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/ops
+copying build/lib/data_providers/ops/shard_state.py -> build/bdist.linux-x86_64/wheel/./data_providers/ops
+copying build/lib/data_providers/ops/shard_control.py -> build/bdist.linux-x86_64/wheel/./data_providers/ops
+copying build/lib/data_providers/ops/adaptive_sweep.py -> build/bdist.linux-x86_64/wheel/./data_providers/ops
+copying build/lib/data_providers/ops/shard_lib.py -> build/bdist.linux-x86_64/wheel/./data_providers/ops
+copying build/lib/data_providers/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers
+copying build/lib/data_providers/readiness.py -> build/bdist.linux-x86_64/wheel/./data_providers
+copying build/lib/data_providers/cli.py -> build/bdist.linux-x86_64/wheel/./data_providers
+copying build/lib/data_providers/server.py -> build/bdist.linux-x86_64/wheel/./data_providers
+creating build/bdist.linux-x86_64/wheel/data_providers/web_ops
+copying build/lib/data_providers/web_ops/health_sources.py -> build/bdist.linux-x86_64/wheel/./data_providers/web_ops
+copying build/lib/data_providers/web_ops/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/web_ops
+copying build/lib/data_providers/web_ops/runner.py -> build/bdist.linux-x86_64/wheel/./data_providers/web_ops
+copying build/lib/data_providers/web_ops/jobs.py -> build/bdist.linux-x86_64/wheel/./data_providers/web_ops
+copying build/lib/data_providers/web_ops/status.py -> build/bdist.linux-x86_64/wheel/./data_providers/web_ops
+copying build/lib/data_providers/web_ops/state.py -> build/bdist.linux-x86_64/wheel/./data_providers/web_ops
+copying build/lib/data_providers/web_ops/health.py -> build/bdist.linux-x86_64/wheel/./data_providers/web_ops
+creating build/bdist.linux-x86_64/wheel/data_providers/data
+copying build/lib/data_providers/data/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/data
+copying build/lib/data_providers/data/symbols.py -> build/bdist.linux-x86_64/wheel/./data_providers/data
+copying build/lib/data_providers/data/clock.py -> build/bdist.linux-x86_64/wheel/./data_providers/data
+creating build/bdist.linux-x86_64/wheel/data_providers/data/staging
+copying build/lib/data_providers/data/staging/merge_staging.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/staging
+copying build/lib/data_providers/data/staging/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/staging
+copying build/lib/data_providers/data/staging/download_guard.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/staging
+copying build/lib/data_providers/data/db.py -> build/bdist.linux-x86_64/wheel/./data_providers/data
+creating build/bdist.linux-x86_64/wheel/data_providers/data/schema
+copying build/lib/data_providers/data/schema/cn_equities.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/reference.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/indicators.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/broker_snapshots.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/option_research.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/futures.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/cn_products.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/cn.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/reference_rates.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/broker_costs.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/risk_snapshots.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/log.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/fx.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/cn_option_contracts.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/data/schema/history.py -> build/bdist.linux-x86_64/wheel/./data_providers/data/schema
+copying build/lib/data_providers/provenance.py -> build/bdist.linux-x86_64/wheel/./data_providers
+creating build/bdist.linux-x86_64/wheel/data_providers/providers
+copying build/lib/data_providers/providers/interactive_underlying.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/interactive_ibkr.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/ibmarks.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/cn_live_chain.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/ibkr_history_errors.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/ibkr_option_data.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/cn_etf.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/source_rank.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/alpaca_http.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/massive.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/cboe_futures.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/nasdaq.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/interactive_reference.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/czce.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/tws.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/theta_history.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/ibkr_bounded_history.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/thetadata.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/massive_futures.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/szse_contracts.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/interactive_massive.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/retained_midpoint.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/interactive_options.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/theta_scheduler.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/cn_positions.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/yahoo_session.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/us_option_data.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/option_quote.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/cn_workspace.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+copying build/lib/data_providers/providers/sina_futures.py -> build/bdist.linux-x86_64/wheel/./data_providers/providers
+creating build/bdist.linux-x86_64/wheel/data_providers/compute
+copying build/lib/data_providers/compute/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/compute
+copying build/lib/data_providers/compute/bs.py -> build/bdist.linux-x86_64/wheel/./data_providers/compute
+copying build/lib/data_providers/__main__.py -> build/bdist.linux-x86_64/wheel/./data_providers
+copying build/lib/data_providers/maintenance.py -> build/bdist.linux-x86_64/wheel/./data_providers
+creating build/bdist.linux-x86_64/wheel/data_providers/jobs
+copying build/lib/data_providers/jobs/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs
+creating build/bdist.linux-x86_64/wheel/data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/backfill_us_window.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/fill_underlying_minutes.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/db_add_indexes.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/check_and_save_marks.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/deliver_capitalization.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/merge_fill_minutes.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/tws_watch_and_sweep.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/fetch_fundamentals.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/download_fill_contracts.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/download_minute_bars.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/build_universe.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/prune_us_daily_duplicates.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/build_symbol_map.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/build_calendar_events.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/migrate_akshare_staging.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/build_reference.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/backfill_cn_expiry.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/cn_frame_store.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/db_split_market_history.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/symbol_map_report.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/download_cn_option_bars.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/db_split_cn.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/fetch_extended_hours_prices.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/rebuild_atm_summaries.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/fetch_tws_account.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/db_add_log_keys.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/fetch_cn_products.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/build_equity_events.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/fetch_ibkr_flex.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/db_restore_pks.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/db_migrate_v2.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/cn_contract.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/download_option_minutes_grid.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+copying build/lib/data_providers/jobs/data_ops/cn_expiry.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/data_ops
+creating build/bdist.linux-x86_64/wheel/data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/build_iv_history_cn_solver.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/download_option_bars.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/import_theta_intraday_greeks.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/download_atm_iv.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/maintain_us_futures.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/fetch_screen_futu.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/atm_smile_memory.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/option_root_history.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/build_iv_history_cn_bulk.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/build_iv_history_cn.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/maintain_cn_catalog.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/build_option_flow.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/fetch_iv_history_ibkr.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/maintain_cfe_catalog.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/maintain_catalogs.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/ibkr_iv_request.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/option_universe.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/option_bar_append.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/maintain_cn_futures.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/ensure_volatility_prices.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/build_etf_universe.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/download_cn_option_bars.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/build_iv_history_cn_venue.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/option_spots.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/maintain_cn_option_history.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/build_cn_futures.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/futures_store.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+creating build/bdist.linux-x86_64/wheel/data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/calendar.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/solve.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/product.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/underlying.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/bars.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/contracts.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/chains.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/venue.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/frames.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/fetch.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/cn_iv/dump.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history/cn_iv
+copying build/lib/data_providers/jobs/history/import_cboe_settlements.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/maintain_vix.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/ibkr_iv_anchor.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/calculate_daily_pv.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/maintain_cn_etf.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+copying build/lib/data_providers/jobs/history/maintain_option_research_sample.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/history
+creating build/bdist.linux-x86_64/wheel/data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/parse_log.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/broker_receipts.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/backfill_us_window.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/position_costs.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/record_trade_cn.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/fetch_tws_ibkr.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/journal_snapshots.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/seed_cboe.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/spots_from_archive.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/schwab_export_snapshot.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/refresh_schwab.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/seed_fills.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/schwab_account_book.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/load_qsqh_orders.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/download_fill_contracts.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/scan_inputs.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/schwab_account_parse.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/cn_ticks.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/load_cn_settlements.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/cn_minute_store.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/schwab_clock_batch.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/cn_trade_window.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/load_schwab_csv.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/archive_exports.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/schwab_report.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/reconcile_fills.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/import_cn_tracker.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/fetch_tws_executions.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/load_ibkr_activity.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/load_ibkr_flex.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/schwab_statement.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/journal_fields.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/capture_exports.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/load_schwab_orders.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/schwab_clock.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/backfill_us_spots.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/fetch_cn_options.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/ibkr_order_collector.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/load_schwab_account.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/fetch_ibkr_flex.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/record_trade.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/load_schwab_transactions.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/schwab_writes.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/load_journal.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/snapshot_chain.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+copying build/lib/data_providers/jobs/trades/source_dirs.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/trades
+creating build/bdist.linux-x86_64/wheel/data_providers/jobs/audit
+copying build/lib/data_providers/jobs/audit/check_duplicates.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/audit
+copying build/lib/data_providers/jobs/audit/__init__.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/audit
+copying build/lib/data_providers/jobs/audit/utc_repair.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/audit
+copying build/lib/data_providers/jobs/audit/run_local_us_continuation_20261023.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/audit
+copying build/lib/data_providers/jobs/audit/brain_inventory.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/audit
+copying build/lib/data_providers/jobs/audit/publish_futures_catalog.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/audit
+copying build/lib/data_providers/jobs/audit/iv_sessions.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/audit
+copying build/lib/data_providers/jobs/audit/us_futures_options.py -> build/bdist.linux-x86_64/wheel/./data_providers/jobs/audit
+copying build/lib/data_providers/credentials.py -> build/bdist.linux-x86_64/wheel/./data_providers
+copying build/lib/data_providers/initialize.py -> build/bdist.linux-x86_64/wheel/./data_providers
+copying build/lib/data_providers/lake.py -> build/bdist.linux-x86_64/wheel/./data_providers
+copying build/lib/data_providers/runtime.py -> build/bdist.linux-x86_64/wheel/./data_providers
+copying build/lib/data_providers/client.py -> build/bdist.linux-x86_64/wheel/./data_providers
+copying build/lib/data_providers/catalog.py -> build/bdist.linux-x86_64/wheel/./data_providers
+running install_egg_info
+Copying data_providers.egg-info to build/bdist.linux-x86_64/wheel/./data_providers-0.2.0.dev0-py3.14.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/data_providers-0.2.0.dev0.dist-info/WHEEL
+creating '/home/vic/data_providers/dist/.tmp-hdu4takw/data_providers-0.2.0.dev0-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'data_providers/__init__.py'
+adding 'data_providers/__main__.py'
+adding 'data_providers/catalog.py'
+adding 'data_providers/cli.py'
+adding 'data_providers/client.py'
+adding 'data_providers/credentials.py'
+adding 'data_providers/initialize.py'
+adding 'data_providers/lake.py'
+adding 'data_providers/maintenance.py'
+adding 'data_providers/provenance.py'
+adding 'data_providers/readiness.py'
+adding 'data_providers/runtime.py'
+adding 'data_providers/server.py'
+adding 'data_providers/compute/__init__.py'
+adding 'data_providers/compute/bs.py'
+adding 'data_providers/data/__init__.py'
+adding 'data_providers/data/clock.py'
+adding 'data_providers/data/db.py'
+adding 'data_providers/data/symbols.py'
+adding 'data_providers/data/schema/__init__.py'
+adding 'data_providers/data/schema/broker_costs.py'
+adding 'data_providers/data/schema/broker_snapshots.py'
+adding 'data_providers/data/schema/cn.py'
+adding 'data_providers/data/schema/cn_equities.py'
+adding 'data_providers/data/schema/cn_option_contracts.py'
+adding 'data_providers/data/schema/cn_products.py'
+adding 'data_providers/data/schema/futures.py'
+adding 'data_providers/data/schema/fx.py'
+adding 'data_providers/data/schema/history.py'
+adding 'data_providers/data/schema/indicators.py'
+adding 'data_providers/data/schema/log.py'
+adding 'data_providers/data/schema/option_research.py'
+adding 'data_providers/data/schema/reference.py'
+adding 'data_providers/data/schema/reference_rates.py'
+adding 'data_providers/data/schema/risk_snapshots.py'
+adding 'data_providers/data/staging/__init__.py'
+adding 'data_providers/data/staging/download_guard.py'
+adding 'data_providers/data/staging/merge_staging.py'
+adding 'data_providers/jobs/__init__.py'
+adding 'data_providers/jobs/audit/__init__.py'
+adding 'data_providers/jobs/audit/brain_inventory.py'
+adding 'data_providers/jobs/audit/check_duplicates.py'
+adding 'data_providers/jobs/audit/iv_sessions.py'
+adding 'data_providers/jobs/audit/publish_futures_catalog.py'
+adding 'data_providers/jobs/audit/run_local_us_continuation_20261023.py'
+adding 'data_providers/jobs/audit/us_futures_options.py'
+adding 'data_providers/jobs/audit/utc_repair.py'
+adding 'data_providers/jobs/data_ops/__init__.py'
+adding 'data_providers/jobs/data_ops/backfill_cn_expiry.py'
+adding 'data_providers/jobs/data_ops/backfill_us_window.py'
+adding 'data_providers/jobs/data_ops/build_calendar_events.py'
+adding 'data_providers/jobs/data_ops/build_equity_events.py'
+adding 'data_providers/jobs/data_ops/build_reference.py'
+adding 'data_providers/jobs/data_ops/build_symbol_map.py'
+adding 'data_providers/jobs/data_ops/build_universe.py'
+adding 'data_providers/jobs/data_ops/check_and_save_marks.py'
+adding 'data_providers/jobs/data_ops/cn_contract.py'
+adding 'data_providers/jobs/data_ops/cn_expiry.py'
+adding 'data_providers/jobs/data_ops/cn_frame_store.py'
+adding 'data_providers/jobs/data_ops/db_add_indexes.py'
+adding 'data_providers/jobs/data_ops/db_add_log_keys.py'
+adding 'data_providers/jobs/data_ops/db_migrate_v2.py'
+adding 'data_providers/jobs/data_ops/db_restore_pks.py'
+adding 'data_providers/jobs/data_ops/db_split_cn.py'
+adding 'data_providers/jobs/data_ops/db_split_market_history.py'
+adding 'data_providers/jobs/data_ops/deliver_capitalization.py'
+adding 'data_providers/jobs/data_ops/download_cn_option_bars.py'
+adding 'data_providers/jobs/data_ops/download_fill_contracts.py'
+adding 'data_providers/jobs/data_ops/download_minute_bars.py'
+adding 'data_providers/jobs/data_ops/download_option_minutes_grid.py'
+adding 'data_providers/jobs/data_ops/fetch_cn_products.py'
+adding 'data_providers/jobs/data_ops/fetch_extended_hours_prices.py'
+adding 'data_providers/jobs/data_ops/fetch_fundamentals.py'
+adding 'data_providers/jobs/data_ops/fetch_ibkr_flex.py'
+adding 'data_providers/jobs/data_ops/fetch_tws_account.py'
+adding 'data_providers/jobs/data_ops/fill_underlying_minutes.py'
+adding 'data_providers/jobs/data_ops/merge_fill_minutes.py'
+adding 'data_providers/jobs/data_ops/migrate_akshare_staging.py'
+adding 'data_providers/jobs/data_ops/prune_us_daily_duplicates.py'
+adding 'data_providers/jobs/data_ops/rebuild_atm_summaries.py'
+adding 'data_providers/jobs/data_ops/symbol_map_report.py'
+adding 'data_providers/jobs/data_ops/tws_watch_and_sweep.py'
+adding 'data_providers/jobs/history/__init__.py'
+adding 'data_providers/jobs/history/atm_smile_memory.py'
+adding 'data_providers/jobs/history/build_cn_futures.py'
+adding 'data_providers/jobs/history/build_etf_universe.py'
+adding 'data_providers/jobs/history/build_iv_history_cn.py'
+adding 'data_providers/jobs/history/build_iv_history_cn_bulk.py'
+adding 'data_providers/jobs/history/build_iv_history_cn_solver.py'
+adding 'data_providers/jobs/history/build_iv_history_cn_venue.py'
+adding 'data_providers/jobs/history/build_option_flow.py'
+adding 'data_providers/jobs/history/calculate_daily_pv.py'
+adding 'data_providers/jobs/history/download_atm_iv.py'
+adding 'data_providers/jobs/history/download_cn_option_bars.py'
+adding 'data_providers/jobs/history/download_option_bars.py'
+adding 'data_providers/jobs/history/ensure_volatility_prices.py'
+adding 'data_providers/jobs/history/fetch_iv_history_ibkr.py'
+adding 'data_providers/jobs/history/fetch_screen_futu.py'
+adding 'data_providers/jobs/history/futures_store.py'
+adding 'data_providers/jobs/history/ibkr_iv_anchor.py'
+adding 'data_providers/jobs/history/ibkr_iv_request.py'
+adding 'data_providers/jobs/history/import_cboe_settlements.py'
+adding 'data_providers/jobs/history/import_theta_intraday_greeks.py'
+adding 'data_providers/jobs/history/maintain_catalogs.py'
+adding 'data_providers/jobs/history/maintain_cfe_catalog.py'
+adding 'data_providers/jobs/history/maintain_cn_catalog.py'
+adding 'data_providers/jobs/history/maintain_cn_etf.py'
+adding 'data_providers/jobs/history/maintain_cn_futures.py'
+adding 'data_providers/jobs/history/maintain_cn_option_history.py'
+adding 'data_providers/jobs/history/maintain_option_research_sample.py'
+adding 'data_providers/jobs/history/maintain_us_futures.py'
+adding 'data_providers/jobs/history/maintain_vix.py'
+adding 'data_providers/jobs/history/option_bar_append.py'
+adding 'data_providers/jobs/history/option_root_history.py'
+adding 'data_providers/jobs/history/option_spots.py'
+adding 'data_providers/jobs/history/option_universe.py'
+adding 'data_providers/jobs/history/cn_iv/__init__.py'
+adding 'data_providers/jobs/history/cn_iv/bars.py'
+adding 'data_providers/jobs/history/cn_iv/calendar.py'
+adding 'data_providers/jobs/history/cn_iv/chains.py'
+adding 'data_providers/jobs/history/cn_iv/contracts.py'
+adding 'data_providers/jobs/history/cn_iv/dump.py'
+adding 'data_providers/jobs/history/cn_iv/fetch.py'
+adding 'data_providers/jobs/history/cn_iv/frames.py'
+adding 'data_providers/jobs/history/cn_iv/product.py'
+adding 'data_providers/jobs/history/cn_iv/solve.py'
+adding 'data_providers/jobs/history/cn_iv/underlying.py'
+adding 'data_providers/jobs/history/cn_iv/venue.py'
+adding 'data_providers/jobs/trades/__init__.py'
+adding 'data_providers/jobs/trades/archive_exports.py'
+adding 'data_providers/jobs/trades/backfill_us_spots.py'
+adding 'data_providers/jobs/trades/backfill_us_window.py'
+adding 'data_providers/jobs/trades/broker_receipts.py'
+adding 'data_providers/jobs/trades/capture_exports.py'
+adding 'data_providers/jobs/trades/cn_minute_store.py'
+adding 'data_providers/jobs/trades/cn_ticks.py'
+adding 'data_providers/jobs/trades/cn_trade_window.py'
+adding 'data_providers/jobs/trades/download_fill_contracts.py'
+adding 'data_providers/jobs/trades/fetch_cn_options.py'
+adding 'data_providers/jobs/trades/fetch_ibkr_flex.py'
+adding 'data_providers/jobs/trades/fetch_tws_executions.py'
+adding 'data_providers/jobs/trades/fetch_tws_ibkr.py'
+adding 'data_providers/jobs/trades/ibkr_order_collector.py'
+adding 'data_providers/jobs/trades/import_cn_tracker.py'
+adding 'data_providers/jobs/trades/journal_fields.py'
+adding 'data_providers/jobs/trades/journal_snapshots.py'
+adding 'data_providers/jobs/trades/load_cn_settlements.py'
+adding 'data_providers/jobs/trades/load_ibkr_activity.py'
+adding 'data_providers/jobs/trades/load_ibkr_flex.py'
+adding 'data_providers/jobs/trades/load_journal.py'
+adding 'data_providers/jobs/trades/load_qsqh_orders.py'
+adding 'data_providers/jobs/trades/load_schwab_account.py'
+adding 'data_providers/jobs/trades/load_schwab_csv.py'
+adding 'data_providers/jobs/trades/load_schwab_orders.py'
+adding 'data_providers/jobs/trades/load_schwab_transactions.py'
+adding 'data_providers/jobs/trades/parse_log.py'
+adding 'data_providers/jobs/trades/position_costs.py'
+adding 'data_providers/jobs/trades/reconcile_fills.py'
+adding 'data_providers/jobs/trades/record_trade.py'
+adding 'data_providers/jobs/trades/record_trade_cn.py'
+adding 'data_providers/jobs/trades/refresh_schwab.py'
+adding 'data_providers/jobs/trades/scan_inputs.py'
+adding 'data_providers/jobs/trades/schwab_account_book.py'
+adding 'data_providers/jobs/trades/schwab_account_parse.py'
+adding 'data_providers/jobs/trades/schwab_clock.py'
+adding 'data_providers/jobs/trades/schwab_clock_batch.py'
+adding 'data_providers/jobs/trades/schwab_export_snapshot.py'
+adding 'data_providers/jobs/trades/schwab_report.py'
+adding 'data_providers/jobs/trades/schwab_statement.py'
+adding 'data_providers/jobs/trades/schwab_writes.py'
+adding 'data_providers/jobs/trades/seed_cboe.py'
+adding 'data_providers/jobs/trades/seed_fills.py'
+adding 'data_providers/jobs/trades/snapshot_chain.py'
+adding 'data_providers/jobs/trades/source_dirs.py'
+adding 'data_providers/jobs/trades/spots_from_archive.py'
+adding 'data_providers/ops/__init__.py'
+adding 'data_providers/ops/adaptive_sweep.py'
+adding 'data_providers/ops/shard_control.py'
+adding 'data_providers/ops/shard_lib.py'
+adding 'data_providers/ops/shard_link.py'
+adding 'data_providers/ops/shard_state.py'
+adding 'data_providers/providers/__init__.py'
+adding 'data_providers/providers/alpaca_http.py'
+adding 'data_providers/providers/cboe_futures.py'
+adding 'data_providers/providers/cn_etf.py'
+adding 'data_providers/providers/cn_live_chain.py'
+adding 'data_providers/providers/cn_positions.py'
+adding 'data_providers/providers/cn_workspace.py'
+adding 'data_providers/providers/czce.py'
+adding 'data_providers/providers/ibkr_bounded_history.py'
+adding 'data_providers/providers/ibkr_history_errors.py'
+adding 'data_providers/providers/ibkr_option_data.py'
+adding 'data_providers/providers/ibmarks.py'
+adding 'data_providers/providers/interactive_ibkr.py'
+adding 'data_providers/providers/interactive_massive.py'
+adding 'data_providers/providers/interactive_options.py'
+adding 'data_providers/providers/interactive_reference.py'
+adding 'data_providers/providers/interactive_underlying.py'
+adding 'data_providers/providers/massive.py'
+adding 'data_providers/providers/massive_futures.py'
+adding 'data_providers/providers/nasdaq.py'
+adding 'data_providers/providers/option_quote.py'
+adding 'data_providers/providers/retained_midpoint.py'
+adding 'data_providers/providers/sina_futures.py'
+adding 'data_providers/providers/source_rank.py'
+adding 'data_providers/providers/szse_contracts.py'
+adding 'data_providers/providers/theta_history.py'
+adding 'data_providers/providers/theta_scheduler.py'
+adding 'data_providers/providers/thetadata.py'
+adding 'data_providers/providers/tws.py'
+adding 'data_providers/providers/us_option_data.py'
+adding 'data_providers/providers/yahoo_session.py'
+adding 'data_providers/seed/__init__.py'
+adding 'data_providers/seed/data_universe_tier1.txt'
+adding 'data_providers/seed/ibkr_iv_universe.txt'
+adding 'data_providers/seed/ibkr_iv_universe_scoped.txt'
+adding 'data_providers/seed/option_root_history.csv'
+adding 'data_providers/seed/symbol_map.csv'
+adding 'data_providers/seed/universe_download.txt'
+adding 'data_providers/seed/universe_top1000.txt'
+adding 'data_providers/seed/volatility_etps.csv'
+adding 'data_providers/shared/__init__.py'
+adding 'data_providers/shared/files.py'
+adding 'data_providers/shared/helpguard.py'
+adding 'data_providers/shared/net.py'
+adding 'data_providers/shared/progress.py'
+adding 'data_providers/shared/ratelimit.py'
+adding 'data_providers/shared/rates.py'
+adding 'data_providers/warehouse/10_fetch_sources.py'
+adding 'data_providers/warehouse/15_fetch_etf_liquidity.py'
+adding 'data_providers/warehouse/20_build_membership.py'
+adding 'data_providers/warehouse/21_reconcile_russell.py'
+adding 'data_providers/warehouse/22_resolve_russell_overlap.py'
+adding 'data_providers/warehouse/25_merge_external_lists.py'
+adding 'data_providers/warehouse/30_download_missing.py'
+adding 'data_providers/warehouse/35_refresh_tail.py'
+adding 'data_providers/warehouse/35b_refresh_tail_nasdaq.py'
+adding 'data_providers/warehouse/36_refetch_symbols.py'
+adding 'data_providers/warehouse/37_fetch_actions.py'
+adding 'data_providers/warehouse/38_trim_zero_rows.py'
+adding 'data_providers/warehouse/39_drop_inconsistent_rows.py'
+adding 'data_providers/warehouse/40_fetch_spare.py'
+adding 'data_providers/warehouse/45_repair_truncated.py'
+adding 'data_providers/warehouse/50_checklist.py'
+adding 'data_providers/warehouse/60_build_database.py'
+adding 'data_providers/warehouse/70_export.py'
+adding 'data_providers/warehouse/80_crosscheck.py'
+adding 'data_providers/warehouse/90_extract_edgar_holdings.py'
+adding 'data_providers/warehouse/95_compare_sources.py'
+adding 'data_providers/warehouse/96_verify_prices.py'
+adding 'data_providers/warehouse/__init__.py'
+adding 'data_providers/warehouse/config.py'
+adding 'data_providers/warehouse/djia_names.py'
+adding 'data_providers/warehouse/etf_liquidity.py'
+adding 'data_providers/warehouse/helpguard.py'
+adding 'data_providers/warehouse/price_csv.py'
+adding 'data_providers/web_ops/__init__.py'
+adding 'data_providers/web_ops/health.py'
+adding 'data_providers/web_ops/health_sources.py'
+adding 'data_providers/web_ops/jobs.py'
+adding 'data_providers/web_ops/runner.py'
+adding 'data_providers/web_ops/state.py'
+adding 'data_providers/web_ops/status.py'
+adding 'data_providers-0.2.0.dev0.dist-info/METADATA'
+adding 'data_providers-0.2.0.dev0.dist-info/WHEEL'
+adding 'data_providers-0.2.0.dev0.dist-info/entry_points.txt'
+adding 'data_providers-0.2.0.dev0.dist-info/top_level.txt'
+adding 'data_providers-0.2.0.dev0.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built dist/data_providers-0.2.0.dev0.tar.gz
+Successfully built dist/data_providers-0.2.0.dev0-py3-none-any.whl
