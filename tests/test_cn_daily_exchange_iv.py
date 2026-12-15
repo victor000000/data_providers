@@ -154,3 +154,21 @@ def test_gfex_without_a_validated_options_lane_stages_nothing(tmp_path):
     lane = iv.gfex(tmp_path, tmp_path / "session", SESSION, "parent", None)
     assert not lane.rows
     assert lane.status["selections"]["2026-12-10"]["state"] == "source_not_complete"
+
+
+def test_shfe_expiries_read_the_sessions_parameter_report(tmp_path):
+    assert iv.shfe_expiries(tmp_path, SESSION) == {}
+    folder = tmp_path / "shfe-masters" / str(SESSION)
+    folder.mkdir(parents=True)
+    rows = [dict(INSTRUMENTID="cu2701C98000", EXPIREDATE="2026-12-25"),
+            dict(INSTRUMENTID="cu2701P96000 ", EXPIREDATE="2026-12-25"),
+            dict(INSTRUMENTID="ru2702C15000", EXPIREDATE="2027-01-26"),
+            dict(INSTRUMENTID="ru2702P15000", EXPIREDATE="2027-01-27")]
+    body = json.dumps(dict(OptionContractBaseInfo=rows)).encode()
+    raw = folder / "response.dat"
+    raw.write_bytes(body)
+    (folder / "result.json").write_text(json.dumps(dict(
+        state="downloaded_validated", http_status=200, raw_path=str(raw), raw_bytes=len(body),
+        raw_sha256=sha256(body).hexdigest())))
+    # A series whose contracts disagree is left out rather than guessed.
+    assert iv.shfe_expiries(tmp_path, SESSION) == {"cu2701": date(2026, 12, 25)}

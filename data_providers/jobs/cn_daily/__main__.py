@@ -75,7 +75,13 @@ def run(home, session, specs, *, network):
 
 # Reference lanes whose recorded bytes cannot be regenerated, with the columns excluded and why.
 # Every other column of these lanes must still match exactly.
+_ADDED_TERMS = dict(
+    ignore=frozenset({"expiry", "tenor_days"}),
+    reason="The 2026-12-09 lanes predate the 2026-12-12 change that records the selected series' official "
+           "option expiry and tenor for CZCE and SHFE/INE native IV; every other column matches exactly.")
 KNOWN_DEVIATIONS = {
+    ("2026-12-09", "screener-iv-czce"): _ADDED_TERMS,
+    ("2026-12-09", "screener-iv-shfe"): _ADDED_TERMS,
     ("2026-12-09", "gfex-si-selected-traded-pair"): dict(
         ignore=frozenset({"receipt_id", "raw_sha256", "original_receipt_sha256",
                           "raw_path", "original_receipt_path"}),

@@ -291,7 +291,8 @@ def czce(home, root, session, release, roster=None, *, out=None):
         receipt = b.envelope(tag, "CZCE", native, dict(day=b.day, method=method, selection=matched,
                                                        terms_sha256=terms_sha, terms_receipt=str(terms["receipt_path"])))
         for prod, v in matched.items():
-            b.emit("CZCE", prod, tag, method, v["iv"], receipt)
+            [expiry] = {v["terms"][leg][1] for leg in v["legs"]}
+            b.emit("CZCE", prod, tag, method, v["iv"], receipt, date.fromisoformat(expiry))
     return b.done()
 
 
@@ -342,6 +343,24 @@ def shfe_venues(home, release):
                    GROUP BY product HAVING count(DISTINCT venue)=1""").fetchall())
 
 
+def shfe_expiries(root, session):
+    """``{native series: option expiry}`` from the session's validated SHFE option parameter report.
+
+    Empty when the report was not retained; a series whose contracts disagree is left out.
+    """
+    folder = Path(root) / "shfe-masters" / str(session)
+    note = folder / "result.json"
+    if not note.is_file() or json.loads(note.read_bytes())["state"] != "downloaded_validated":
+        return {}
+    _, raw, _ = retained(folder)
+    found = defaultdict(set)
+    for t in json.loads(Path(raw).read_bytes())["OptionContractBaseInfo"]:
+        series = re.match(r"[a-z]+\d{4}", t["INSTRUMENTID"].strip().lower())
+        if series:
+            found[series[0]].add(date.fromisoformat(t["EXPIREDATE"]))
+    return {k: next(iter(v)) for k, v in found.items() if len(v) == 1}
+
+
 def shfe(home, root, session, release, roster=None, *, out=None, venues=None):
     """``screener-iv-shfe``: SHFE and INE native most-traded-series SIGMA.
 
@@ -362,11 +381,14 @@ def shfe(home, root, session, release, roster=None, *, out=None, venues=None):
     if selections:
         method = "legacy_recorded/" + SHFE_TAG
         receipt = b.envelope(SHFE_TAG, "SHFE", native, dict(day=b.day, method_id=method, selection=selections))
+        expiries = shfe_expiries(root, b.session)
         for r in selections:
             venue, product = r["venue"], r["product"]
             assert (venue, product) in b.families and b.families[venue, product]["source"] == SHFE_TAG
             assert contracts[product] > 0
-            b.emit(venue, product, SHFE_TAG, method, float(r["iv"]), receipt)
+            expiry = expiries.get(r["native_series"].lower())
+            assert expiry is None or expiry >= b.session
+            b.emit(venue, product, SHFE_TAG, method, float(r["iv"]), receipt, expiry)
             accepted.append(f"CN:{venue}:{product}")
     b.select(dict(accepted=accepted, venue_roster=contracts, source_receipt=str(native["receipt_path"])))
     return b.done()

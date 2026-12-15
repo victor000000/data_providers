@@ -22,13 +22,16 @@ def test_lane_selection_by_family_and_name():
         cli.selected(["no-such-lane"])
 
 
-def test_known_deviations_only_relax_hash_and_path_columns():
+def test_known_deviations_only_relax_hash_path_or_added_term_columns():
+    provenance = {"receipt_id", "raw_sha256", "original_receipt_sha256", "raw_path", "original_receipt_path"}
     for (session, lane), item in cli.KNOWN_DEVIATIONS.items():
         date.fromisoformat(session)
         assert lane in lanes.by_name()
         assert item["reason"]
-        assert item["ignore"] <= {"receipt_id", "raw_sha256", "original_receipt_sha256",
-                                  "raw_path", "original_receipt_path"}
+        # Either unreproducible provenance bytes, or the expiry/tenor added to CZCE and SHFE IV
+        # after the reference session; the IV and every other value must still match.
+        assert item["ignore"] <= provenance or (
+            item["ignore"] == {"expiry", "tenor_days"} and lane in {"screener-iv-czce", "screener-iv-shfe"})
 
 
 def test_previous_session_root_requires_one_retained_folder(tmp_path, monkeypatch):
