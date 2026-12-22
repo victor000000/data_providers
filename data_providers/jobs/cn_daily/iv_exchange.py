@@ -302,8 +302,8 @@ def shfe_select(document, venues, day, notes):
     """Per product, the native SIGMA of the series with the greatest option volume.
 
     ``document`` is the report parsed with ``parse_float=Decimal``; ``venues`` maps a
-    product to its single SHFE/INE venue. Equal top volumes with distinct SIGMA are
-    noted and skipped.
+    product to its single SHFE/INE venue. Equal top volumes with distinct SIGMA, and a
+    product ``venues`` does not carry, are noted and skipped.
     """
     inputs = defaultdict(list)
     for entry in document["o_cursigma"]:
@@ -325,6 +325,9 @@ def shfe_select(document, venues, day, notes):
             continue
         _, value, instrument = selected[0]
         assert re.fullmatch(product + r"\d{4}", instrument.upper())
+        if product not in venues:
+            notes.append(dict(source=SHFE_TAG, product=product, day=day, reason="product_not_in_release_map"))
+            continue
         selections.append(dict(venue=venues[product], product=product, native_series=instrument,
                                iv=str(value), volume=str(top)))
     return selections
@@ -431,7 +434,8 @@ def gfex_select(records, terms, calendar, session):
     """PD/PS/PT selections whose pair agrees with and is covered by the contract terms.
 
     ``terms`` maps contract ID to ``(start, end)`` trade dates. PS expiries follow the
-    exchange calendar rule; PD/PT take the single expiry the terms list for the series.
+    exchange calendar rule, and a PS series whose listed end date disagrees with it is
+    withheld; PD/PT take the single expiry the terms list for the series.
     """
     series = defaultdict(set)
     for code, (start, expiry) in terms.items():
@@ -451,8 +455,11 @@ def gfex_select(records, terms, calendar, session):
             if not candidates and (date(year, month, 1) - session).days > 110:
                 continue
             [expiry] = candidates
-        if code in terms:
-            assert terms[code][0] <= session and expiry == terms[code][1]
+        # Retained terms can predate a holiday notice that moves the calendar-rule expiry.
+        # Such a PS series still ranks by activity, but is not published until the two agree.
+        agreed = code not in terms or expiry == terms[code][1]
+        assert code not in terms or terms[code][0] <= session
+        assert agreed or product == "PS"
         if not 0 < (expiry - session).days <= 75:
             continue
         price, vol = Decimal(str(r["clearPrice"])), int(r["volumn"])
@@ -462,7 +469,7 @@ def gfex_select(records, terms, calendar, session):
         assert g[4] not in groups[key]
         groups[key][g[4]] = price, code, vol
         activity[product, expiry] += vol
-        if code in terms or product == "PS":
+        if agreed and (code in terms or product == "PS"):
             exact[key][g[4]] = price, code, vol
             obs[product, expiry] += vol
     chosen, checked = gfex_choose(session, groups, activity), gfex_choose(session, exact, obs)

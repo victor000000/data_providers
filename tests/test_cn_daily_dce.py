@@ -239,6 +239,22 @@ def test_roster_carries_the_parent_runs_stated_rosters(tmp_path):
         dce.parent_run(tmp_path, "other")
 
 
+def test_stated_roster_replaces_the_parents_from_its_effective_session(tmp_path):
+    base = tmp_path / "var/maintenance"
+    run = base / "market-catchup-cn-20261216"
+    (run / "dce").mkdir(parents=True)
+    (run / "verified-delivery.json").write_text(json.dumps(dict(release="R1")))
+    (run / "dce/plan.json").write_text(json.dumps(dict(source_rosters=["old"])))
+    (base / "dce-option-rosters").mkdir()
+    for day, name in (("2026-12-17", "new"), ("2027-01-19", "later")):
+        (base / "dce-option-rosters" / f"{day}.json").write_text(
+            json.dumps(dict(effective_from=day, source_rosters=[name])))
+    assert dce.stated_rosters(tmp_path, date(2026, 12, 16), "R1") == ["old"]
+    assert dce.stated_rosters(tmp_path, date(2026, 12, 17), "R1") == ["new"]
+    assert dce.stated_rosters(tmp_path, date(2027, 1, 18), "R1") == ["new"]
+    assert dce.stated_rosters(tmp_path, date(2027, 1, 19), "R1") == ["later"]
+
+
 def test_parent_run_follows_release_parents_to_the_last_cn_delivery(tmp_path, monkeypatch):
     base = tmp_path / "var" / "maintenance"
     for name, record, release in (("market-catchup-cn-20261208-us-20261207", "final-verified-delivery.json", "C8"),

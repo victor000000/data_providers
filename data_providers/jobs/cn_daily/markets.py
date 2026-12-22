@@ -243,6 +243,12 @@ def shfe_options(raw, session):
 # ---------------------------------------------------------------- parent-release context
 
 
+# SHFE-group products the exchange has listed that the parent product map does not carry yet.
+# A product in neither place still fails, so a new listing is reviewed before it is staged.
+# CM: corrugated medium futures and options, SHFE notice of 2026-11-27, first traded 2026-12-18.
+SHFE_GROUP_LISTINGS = {"CM": ("SHFE", "CN:SHFE:CM")}
+
+
 def parent_context(home, release, session, venue):
     """Read what the parent release contributes to one venue's stage.
 
@@ -269,6 +275,8 @@ def parent_context(home, release, session, venue):
                 assert venue_of.get(p, v) == v
                 venue_of[p] = v
                 canonical[p] = c
+            for p, (v, c) in SHFE_GROUP_LISTINGS.items():
+                assert venue_of.setdefault(p, v) == v and canonical.setdefault(p, c) == c
         venues = ["GFEX"] if venue == "gfex" else ["SHFE", "INE"]
         rows = db.execute("""SELECT venue,contract,expiry,expiry_source,report_day,expiry_receipt_id,
                 corroborating_report_day,corroborating_receipt_id,evidence_method

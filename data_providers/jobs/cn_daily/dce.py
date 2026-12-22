@@ -29,7 +29,9 @@ Session roster rule (replaces the hard-coded November 20 plan files):
     with ``months`` supplies the option-chain receipts, month grids and main-series products
     of the adaptive methods; the roster without ``months`` is the fixed sampled grid. When no
     roster series is unexpired, every product is held with ``roster_series_expired`` until a
-    new chain/grid roster is stated.
+    new chain/grid roster is stated: ``dce-option-rosters/<YYYYMMDD>.json`` in the maintenance
+    folder names the rosters that replace the parent's from its ``effective_from`` session on.
+    State it before the roster expiry; the sampled method needs at least 7 days to expiry.
 
 Futures roster rule (replaces the hard-coded November 19 listing and 2612..2712 window):
     The outright DCE contracts listed by the parent release's latest complete exchange
@@ -259,11 +261,21 @@ def parent_run(home, release):
     raise LookupError(f"No CN run folder delivered release {release} or any ancestor")
 
 
+def stated_rosters(home, session, release):
+    """The newest roster statement effective for ``session``, else the parent run's rosters."""
+    folder = Path(home) / "var" / "maintenance" / "dce-option-rosters"
+    statements = [read(p) for p in sorted(folder.glob("*.json"))]
+    effective = [s for s in statements if s["effective_from"] <= str(session)]
+    if effective:
+        return max(effective, key=lambda s: s["effective_from"])["source_rosters"]
+    return read(parent_run(home, release) / "dce" / "plan.json")["source_rosters"]
+
+
 def roster(home, session, release):
-    """Derive the session's option roster from the parent release's stated DCE rosters."""
+    """Derive the session's option roster from the newest statement or the parent's DCE rosters."""
     session = _day(session)
     base = Path(home) / "var" / "maintenance"
-    stated = read(parent_run(home, release) / "dce" / "plan.json")["source_rosters"]
+    stated = stated_rosters(home, session, release)
     items, fixed, months, chains, mains, fixed_path, months_path = {}, [], {}, {}, [], None, None
     for name in stated:
         path = base / name / "plan.json"

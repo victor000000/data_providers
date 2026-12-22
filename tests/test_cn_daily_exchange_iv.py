@@ -131,6 +131,15 @@ def test_shfe_takes_the_top_volume_series_and_notes_ties():
     assert contracts == {"CU": 1}
 
 
+def test_shfe_notes_a_product_the_release_map_does_not_carry():
+    document = {"o_cursigma": [dict(PRODUCTID="cm_o", INSTRUMENTID="cm2705", SIGMA="0.20", VOLUME=Decimal("5")),
+                               dict(PRODUCTID="cu_o", INSTRUMENTID="cu2701", SIGMA="0.30", VOLUME=Decimal("9"))]}
+    notes = []
+    picked = iv.shfe_select(document, {"CU": "SHFE"}, "2026-12-21", notes)
+    assert [r["product"] for r in picked] == ["CU"]
+    assert notes == [dict(source=iv.SHFE_TAG, product="CM", day="2026-12-21", reason="product_not_in_release_map")]
+
+
 def test_gfex_requires_terms_for_both_legs():
     expiry = date(2027, 1, 8)
     years = (expiry - SESSION).days / 365
@@ -148,6 +157,24 @@ def test_gfex_requires_terms_for_both_legs():
     assert [p["product"] for p in picked] == ["PD"]
     assert picked[0]["strike"] == 224.0 and picked[0]["tenor"] == 29
     assert picked[0]["iv"] == pytest.approx(.4, abs=1e-6)
+
+
+@pytest.mark.parametrize("stale_volume,picked_products", [(5, ["PS"]), (500, [])])
+def test_gfex_withholds_a_ps_series_whose_terms_disagree_with_the_calendar(stale_volume, picked_products):
+    calendar = [date(2026, 12, 31) + timedelta(days=i) for i in range(1, 60)]
+    near, far = calendar[4], calendar[35]
+    records, terms = [], {}
+    for series, expiry, listed, volume in (("ps2702", near, near, 50), ("ps2703", far, far - timedelta(days=10), stale_volume)):
+        years = (expiry - SESSION).days / 365
+        for strike in (396.0, 400.0, 404.0):
+            for side in "CP":
+                code = f"{series}-{side}-{strike:g}"
+                records.append(dict(delivMonth=code, clearPrice=round(black76(400.0, strike, years, .4, side == "C"), 6),
+                                    volumn=volume))
+                terms[code] = (date(2026, 11, 1), listed)
+    picked = iv.gfex_select(records, terms, calendar, SESSION)
+    assert [p["product"] for p in picked] == picked_products
+    assert all(p["expiry"] == str(near) for p in picked)
 
 
 def test_gfex_without_a_validated_options_lane_stages_nothing(tmp_path):
