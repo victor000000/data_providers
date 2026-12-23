@@ -10,21 +10,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
+        with:
+          version: "0.12.19"
       - run: make setup
       - name: Check canonical documentation
         run: make docs-check
-      - name: Check readiness code
-        run: ./scripts/native.sh python -m ruff check --no-cache data_providers/readiness.py tests/test_readiness.py scripts/check_docs.py tests/test_docs_check.py
+      - name: Lint runtime, readiness and documentation checks
+        run: ./scripts/native.sh python -m ruff check --no-cache data_providers/readiness.py tests/test_readiness.py scripts/check_docs.py tests/test_docs_check.py data_providers/runtime.py tests/test_runtime_paths.py
       - name: Run full isolated unit suite
         run: make test
         env:
           PYTEST_ADDOPTS: --junitxml=test-results/unit.xml
       - run: make build
+      - name: Check installed wheel outside the checkout
+        run: make wheel-check
       - name: Retain unit results and distributions
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: unit-results-and-distributions
           path: |

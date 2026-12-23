@@ -39,14 +39,16 @@ def trading_logs_dir():
 
 def _configured_path(key):
     """``[paths].<key>`` from the local configuration (git-ignored ``config.local.toml``)."""
-    import tomllib
     config = Path(os.environ.get(
         "DATA_PROVIDERS_CONFIG", Path(__file__).resolve().parents[1] / "config.local.toml")).expanduser()
     if not config.is_file():
         return None
     with config.open("rb") as handle:
         value = tomllib.load(handle).get("paths", {}).get(key)
-    return Path(value).expanduser() if value else None
+    if not value:
+        return None
+    path = Path(value).expanduser()
+    return path if path.is_absolute() else (config.parent / path).resolve()
 
 
 ROOT = data_home()

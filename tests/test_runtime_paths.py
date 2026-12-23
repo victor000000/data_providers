@@ -41,3 +41,15 @@ def test_trading_logs_come_from_local_config_paths(tmp_path, monkeypatch):
     assert runtime.trading_logs_dir() == tmp_path / "exports"
     monkeypatch.setenv("DATA_PROVIDERS_CONFIG", str(tmp_path / "absent.toml"))
     assert runtime.trading_logs_dir() == Path.home() / "trading_logs"
+
+
+def test_relative_trading_logs_follow_config_from_another_directory(tmp_path, monkeypatch):
+    monkeypatch.delenv("TRADING_LOGS_DIR", raising=False)
+    monkeypatch.setattr(Path, "is_dir", lambda path: False)
+    config = tmp_path / "settings" / "local.toml"
+    config.parent.mkdir()
+    config.write_text('[paths]\ntrading_logs_dir = "exports"\n')
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("DATA_PROVIDERS_CONFIG", "settings/local.toml")
+    assert runtime.trading_logs_dir() == config.parent / "exports"
+    assert not (config.parent / "exports").exists()

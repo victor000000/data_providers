@@ -84,7 +84,7 @@ python3 tests/ops/test_provider_storage_guard.py
 
 ## Inspect before starting work
 
-1. Read [AGENTS.md](../AGENTS.md) and the [active market scope](requirements/MARKET_DATA_SCOPE_20261019.json).
+1. Read [AGENTS.md](../AGENTS.md) and the active market scope (local `requirements/MARKET_DATA_SCOPE_20261019.json`).
 2. Inspect current status, checkpoint, raw receipts, processes and locks. Preserve
    a healthy downloader and its finalizer; do not start an overlapping broad run.
 3. Compare request, staged-row and verified-delivery counters with the previous
@@ -141,19 +141,19 @@ The original 4,602-symbol attempt pass is complete. Selected failed-window retri
 use `.local/retry-failed-iv-windows-20261022.py` and the separate
 `iv-ten-year-20261019/retry-failed-20261022/` status, immutable queue and ledger.
 Every existing ledger key is skipped, including failed and uncertain attempts.
-Inspect the [historical-timeout diagnosis](requirements/IV_HISTORICAL_TIMEOUT_DEBUG_20261022.json)
+Inspect the historical-timeout diagnosis (local `requirements/IV_HISTORICAL_TIMEOUT_DEBUG_20261022.json`)
 before recovery. API readiness alone does not prove historical transfer health.
 Scheduled maintenance must diagnose stalled transfers and apply bounded fixes;
 preserve a healthy worker and never cycle unchanged failures blindly.
-The [October 22 gap diagnosis](requirements/IV_GAP_DIAGNOSIS_AND_DELIVERY_20261022.json)
+The October 22 gap diagnosis (local `requirements/IV_GAP_DIAGNOSIS_AND_DELIVERY_20261022.json`)
 separates proven pre-source periods from unresolved service responses. Error 162
 is a general HMDS message; use its text to distinguish permission refusals,
 timeouts, cancellations and no-data responses. Reclassification never clears an
 existing request ledger. New October 19–21 intervals are tracked separately under
 `runtime/var/maintenance/iv-gap-debug-20261022/recent*/status.json`; the recovery
 controller and monitor recognize these workers without restarting the old pass.
-See [acquisition requirement](requirements/TEN_YEAR_IV_ACQUISITION_20261019.md)
-and [damaged-cache recovery](requirements/IV_DAMAGED_CACHE_RECOVERY_20261021.json).
+See acquisition requirement (local `requirements/TEN_YEAR_IV_ACQUISITION_20261019.md`)
+and damaged-cache recovery (local `requirements/IV_DAMAGED_CACHE_RECOVERY_20261021.json`).
 
 ## Automatic broker recovery
 
@@ -192,10 +192,10 @@ kernel lock ownership, not file existence, determines whether work is active.
   failed/unfinished selection uses that run's frozen windows and `--prices-only
   --priority-roots`, not a duplicate catalog discovery.
 - EWZ's October 19 capture/consumer acceptance is completed. It is a bounded historical
-  snapshot, not a continuously live feed. See the [exact-leg handoff](requirements/EWZ_PROPOSED_EXACT_LEG_LOOKUP_20261019.md).
+  snapshot, not a continuously live feed. See the exact-leg handoff (local `requirements/EWZ_PROPOSED_EXACT_LEG_LOOKUP_20261019.md`).
 - CN's October 20 afternoon exact-contract snapshot is completed. Do not automatically
   repeat it. Strict realtime acceptance remains blocked by delay/book-clock evidence
-  and skew failures. [Progress](requirements/CN_REALTIME_PNL_PROGRESS_20261020.json)
+  and skew failures. Progress (local `requirements/CN_REALTIME_PNL_PROGRESS_20261020.json`)
   and `cn-held-source-20261020/latest.json` locate the durable packet.
 - `.local/check-cn-native-publication-20261020.py` checks exact canonical content
   against a verified publication without requesting another market capture.

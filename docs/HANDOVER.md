@@ -13,7 +13,7 @@ It does not declare live workers healthy or delivered coverage complete. Consult
 4. [Data access](DATA_ACCESS.md) and [Dataset reference](DATASETS.md): consumer contracts.
 5. [Maintenance](MAINTENANCE.md) and [Operations](OPERATIONS.md): plan, locks and recovery.
 6. [Evidence access](EVIDENCE.md): private/public references and dated results.
-7. [Requirements](requirements/README.md): exact consumer requests and dated evidence.
+7. Requirements (local `requirements/README.md`): exact consumer requests and dated evidence.
 
 US and mainland CN underlying PV and listed options are the active acquisition
 scope. Actual futures, calendars, actions and specifications remain included.

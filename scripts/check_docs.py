@@ -47,11 +47,6 @@ def check_links(root, paths):
                 continue
             destination = (path.parent / unquote(link.path)).resolve() if link.path else path.resolve()
             if not destination.exists():
-                # The requirement/evidence folder is local-only (git-ignored); a checkout
-                # without it validates its own links but cannot resolve links into it.
-                private = (root / 'docs/requirements').resolve()
-                if destination.is_relative_to(private) and not private.exists():
-                    continue
                 errors.append(f'{path.relative_to(root)}: missing {target}')
             elif (link.fragment and destination.suffix == '.md'
                   and unquote(link.fragment) not in anchors(destination.read_text())):

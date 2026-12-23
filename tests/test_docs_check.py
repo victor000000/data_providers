@@ -43,10 +43,8 @@ def test_stale_catalog_rows_are_rejected_even_when_all_real_rows_exist():
     assert docs.catalog_errors(reference.replace(row, row + '\n' + row), [row])
 
 
-def test_links_into_absent_local_requirements_are_skipped(tmp_path):
+def test_private_evidence_must_not_be_a_broken_checkout_link(tmp_path):
     (tmp_path / "docs").mkdir()
     page = tmp_path / "docs/README.md"
-    page.write_text("[req](requirements/X.json) [gone](MISSING.md)\n")
-    assert docs.check_links(tmp_path, [page]) == ["docs/README.md: missing MISSING.md"]
-    (tmp_path / "docs/requirements").mkdir()
-    assert len(docs.check_links(tmp_path, [page])) == 2
+    page.write_text("[req](requirements/X.json) and local `requirements/Y.json`\n")
+    assert docs.check_links(tmp_path, [page]) == ["docs/README.md: missing requirements/X.json"]

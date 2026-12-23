@@ -1,7 +1,7 @@
 # Native Linux / WSL environment
 
 Docker is not required. Development, tests, builds and maintenance run
-on the host from `/home/vic/data_providers`.
+from the repository root. A clean clone can live anywhere on the Linux filesystem.
 
 ## Setup
 
@@ -12,16 +12,27 @@ make setup
 make test
 make build
 ./scripts/native.sh data-providers datasets
-./scripts/native.sh data-providers maintain --scope trades
 ```
 
-Setup uses the committed `uv.lock`, a project-private Python 3.14, and `.venv-native/`. The current portable
-interpreter is `runtime/python/bin/python3.14`; fresh installations download
-Python into `.python-native/`. It never syncs into the old container virtualenv. During migration, compatible
-Linux distributions can be copied into the fresh native environment and reconciled
-against the lockfile; native entry points and package paths are rebuilt. On this installation `.venv` is a compatibility symlink to
-`.venv-native`; the obsolete `.venv-container` was deleted at the user's request.
-Do not run `uv sync` without `UV_PROJECT_ENVIRONMENT=.venv-native`; use `make setup`.
+Setup uses the committed `uv.lock` and a project-specific `.venv-native/`.
+It prefers `runtime/python/bin/python3.14` when available. Otherwise uv selects
+Python 3.14, using an existing interpreter or downloading one under
+`.python-native/`. Setup creates a `.venv` symlink only if that name is free.
+Use `make setup` to keep the native environment selected.
+
+## Setup troubleshooting
+
+- **Missing command or import.** Check `uv --version`, run `make setup` and
+  confirm `./scripts/native.sh python -V` reports Python 3.14. A pre-existing
+  `.venv` can point elsewhere. Leave it in place and use the wrapper.
+- **Locked sync fails.** Check package index access and that `pyproject.toml`
+  and `uv.lock` come from the same revision. Do not regenerate the lock just
+  to install a checkout.
+- **Exit 75.** The wrapper detected a migration hold or failed storage guard.
+  Stop and consult [Operations](OPERATIONS.md) before taking further action.
+- **Missing warehouse.** A fresh clone can list datasets without any rows.
+  Check the selected home against [Configuration](CONFIGURATION.md) before
+  attempting reads. Leave initialization and acquisition to the storage owner.
 
 Use `scripts/native.sh COMMAND ...` for jobs. It selects the native environment,
 UTC, the existing `runtime/`, and the Windows trading-export directory. Environment
@@ -188,7 +199,7 @@ started requests finish and retain their receipts. Default result ordering is
 unchanged. These changes remove local scheduling limits; they do not establish a
 network speedup, and existing healthy workers are not restarted to adopt them.
 
-For the [one-minute SPXW request](requirements/QC_0DTE_CUSTOM_AXIS_1M_20261029.md),
+For the one-minute SPXW request (local `requirements/QC_0DTE_CUSTOM_AXIS_1M_20261029.md`),
 the Standard-compatible bulk unit is one dated expiry with `strike=*`,
 `right=both`, and `interval=1m`, within the frozen pilot and overlap audit. Preserve
 the full listed chain and actual session bounds. Do not expand to every expiry

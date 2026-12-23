@@ -26,12 +26,13 @@ monkeypatching and reload behavior. See [Migration](MIGRATION.md) for original p
 
 ## Checks
 
-Run on the host from `/home/vic/data_providers`:
+From the checkout root after `make setup`, run
 
 ```bash
 make docs-check
 make test
 make build
+make wheel-check
 ```
 
 `make test` uses `scripts/native.sh python -m pytest -q` and an isolated temporary runtime.
@@ -45,16 +46,24 @@ into a passing full consumer gate. Documentation-only revisions need link, CLI
 example and configuration checks, not a live download cycle.
 
 Create or reconcile the native environment with `make setup` on the Linux/WSL
-host. It selects `.venv-native` and the locked private Python. The old
+host. It selects `.venv-native` and Python 3.14. The old
 `.venv-container` and Docker recovery backups were deleted on 2026-10-23; do not recreate them. CI uses the
 same native Make targets. No Docker daemon or image is required.
 
 ## CI and release review
 
 [check.yml](../.github/workflows/check.yml) runs on pushes, pull requests and manual
-dispatch with read-only repository permissions. It bootstraps the locked native
-environment, checks documentation and readiness lint, runs the full unit suite
-with JUnit output, and builds distributions. Its Python deployment target is 3.14;
+dispatch with read-only repository contents access. Actions are pinned by commit
+and checkout does not retain Git credentials. The job sets up the locked environment,
+checks canonical links, CLI help, catalog rows and versions, then runs Ruff on
+readiness, runtime paths and documentation checks plus their tests.
+
+The full suite produces JUnit XML. After building, `make wheel-check` installs
+the wheel and locked core dependencies into a temporary environment outside
+the checkout. It checks the public catalog, bundled symbol map and absence of
+runtime creation. If multiple wheels exist in `dist/`, use a clean build directory
+or move older wheels aside first. The job retains available test results and
+distributions for 14 days. CI tests Python 3.14 only and
 the package metadata minimum >=3.11 is not a claim of a tested Python matrix.
 No live source credentials are needed. Do not put runtime/config/account contents
 in CI artifacts. Keep software versions in pyproject.toml, package __version__ and

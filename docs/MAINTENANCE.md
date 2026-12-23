@@ -1,7 +1,7 @@
 # Market-data maintenance
 
 Scope: US and mainland CN PV/listed options plus supporting reference data and
-independent broker/journal maintenance. See [active scope](requirements/MARKET_DATA_SCOPE_20261019.json).
+independent broker/journal maintenance. See active scope (local `requirements/MARKET_DATA_SCOPE_20261019.json`).
 Before executing, inspect [Operations](OPERATIONS.md) for active workers and saved
 checkpoints. Commands below run on the host using the [native environment](NATIVE.md).
 

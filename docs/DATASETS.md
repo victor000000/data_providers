@@ -211,7 +211,7 @@ A reported amount remains source data when those checks withhold VWAP.
 Lineage records the original report, unit conversion, multiplier, dated tick
 rule evidence and pinned input release. Historical availability is unknown.
 Detailed coverage and exact held keys are in the
-[requirements status](requirements/PROVIDER_GAP_STATUS_20261114.md).
+requirements status (local `requirements/PROVIDER_GAP_STATUS_20261114.md`).
 
 CFFEX option turnover uses source `cffex_official_index_option_daily` and
 instrument IDs such as `CN:CFFEX:OPT:IO2501-C-3700` in `daily_indicators`.

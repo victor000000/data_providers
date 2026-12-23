@@ -1,4 +1,4 @@
-.PHONY: setup test build datasets plan docs-check
+.PHONY: setup test build datasets plan docs-check wheel-check
 
 setup:
 	./scripts/setup-native.sh
@@ -17,3 +17,6 @@ plan:
 
 docs-check:
 	./scripts/native.sh python scripts/check_docs.py --cli
+
+wheel-check:
+	bash scripts/check-wheel.sh

@@ -26,3 +26,4 @@ third_party/QuantLib/
 
 # Dated requirement and delivery evidence: local operational records, not published.
 docs/requirements/
+test-results/

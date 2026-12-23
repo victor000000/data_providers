@@ -1,7 +1,7 @@
 # BRAIN PV/options delivery
 
 This page preserves dated delivery/method evidence. For current acquisition scope,
-see [requirements](requirements/README.md); for live status, see
+see requirements (local `requirements/README.md`); for live status, see
 [Operations](OPERATIONS.md). Counts and “current” results below refer to their
 recorded run, not a continuously refreshed coverage claim.
 
@@ -102,7 +102,7 @@ is performed by this audit.
 ## Initial cached-catalog PV sample
 
 The requirement is preserved in
-[the complete handoff](requirements/BRAIN_PV_OPTIONS_20261018.md). Its 20,181 field
+the complete handoff (local `requirements/BRAIN_PV_OPTIONS_20261018.md`). Its 20,181 field
 keys describe desired data; metadata is not historical value coverage.
 
 The provider audit `data_providers.jobs.audit.brain_inventory` verifies all catalog

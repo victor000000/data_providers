@@ -75,7 +75,11 @@ git-ignored `config.local.toml` (see `config.example.toml`). A nonempty explicit
 `TRADING_LOGS_DIR` override wins.
 
 `trading_logs_dir()` checks the explicit override, then an existing
-`/root/trading_logs`, then the configured folder, finally `~/trading_logs`. Those compatibility fallbacks do not prove that an authoritative
+`/root/trading_logs`, then the configured folder, finally `~/trading_logs`.
+Relative TOML paths such as `trading_logs_dir = "exports"` resolve beside the
+configuration file. Relative environment overrides resolve from the process
+working directory (the checkout root under the native wrapper).
+Those compatibility fallbacks do not prove that an authoritative
 source is mounted or fresh. Normal host maintenance must use the current mounted
 exports and the canonical scan described in [Maintenance](MAINTENANCE.md).
 A missing source blocks trading loaders and broker refreshes.

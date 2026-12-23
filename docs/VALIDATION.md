@@ -50,7 +50,7 @@ publication blockers without asserting that permissions remain unchanged forever
 - [October 21 documentation review](DOC_REVIEW_20261021.md) records documentation
   checks; it does not claim a new production maintenance or performance run.
 
-Known gaps remain explicit in [requirements](requirements/README.md), including
+Known gaps remain explicit in requirements (local `requirements/README.md`), including
 QC 504 option-derived observations, executable historical NBBO, point-in-time action
 and contract metadata, CN source delay/book clocks and damaged raw-cache provenance.
 Successful publication does not remove those gaps.

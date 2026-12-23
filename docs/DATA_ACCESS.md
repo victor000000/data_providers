@@ -134,7 +134,7 @@ port mapping is needed. Keep remote binds authenticated as described above.
   calibration, rankings and scenarios remain consumer-owned.
 
 See [architecture](ARCHITECTURE.md), [historical options](HISTORICAL_OPTIONS.md),
-[daily indicators](DAILY_INDICATORS.md) and the [requirements index](requirements/README.md).
+[daily indicators](DAILY_INDICATORS.md) and the requirements index (local `requirements/README.md`).
 
 ## Intraday vendor Greeks
 

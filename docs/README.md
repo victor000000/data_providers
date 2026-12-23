@@ -20,7 +20,7 @@ baseline; [audit coverage](DOC_REVIEW_20261107.md) records scope and limitations
 | Add a source, dataset or schema change | [Development](DEVELOPMENT.md) | [Provider reference](PROVIDERS.md), [Architecture](ARCHITECTURE.md) |
 | Test and release source | [CI](CI.md) | [Source release procedure](DEVELOPMENT.md#ci-and-release-review) |
 | Verify a data delivery | [Publication and status reporting](OPERATIONS.md#publication-and-status-reporting) | [Validation and inclusion evidence](VALIDATION.md) |
-| Resolve a consumer requirement or formula | [Requirements index](requirements/README.md) | Relevant dated request and delivery evidence |
+| Resolve a consumer requirement or formula | Requirements index (local `requirements/README.md`) | Relevant dated request and delivery evidence |
 
 Read-only daily coverage: [Readiness assessment](READINESS.md). Next release: [v0.2 design and self-review](V02_DESIGN.md).
 
@@ -42,7 +42,7 @@ Read-only daily coverage: [Readiness assessment](READINESS.md). Next release: [v
 | [Development](DEVELOPMENT.md) | Source map, isolated checks, change recipes and documentation upkeep |
 | [CI](CI.md) | Clean-checkout workflow, retained results and exact-SHA acceptance |
 | [Validation](VALIDATION.md) | What tests/publication establish; dated validation history |
-| [Requirements index](requirements/README.md) | Current scope and consumer requirements/evidence (local only: dated operational records are not published) |
+| Requirements index (local `requirements/README.md`) | Current scope and consumer requirements/evidence (local only: dated operational records are not published) |
 | [Historical options](HISTORICAL_OPTIONS.md) | Dated quote/metadata deliveries and access limits |
 | [Daily indicators](DAILY_INDICATORS.md) | Implemented formulas, source basis and warmup |
 | [BRAIN values](BRAIN_VALUES.md) | Dated metadata/value delivery and equivalence limits |
@@ -54,7 +54,7 @@ Read-only daily coverage: [Readiness assessment](READINESS.md). Next release: [v
 ## Authority and freshness
 
 1. Human instructions and [AGENTS.md](../AGENTS.md) define authorization and ownership.
-2. [Active market scope](requirements/MARKET_DATA_SCOPE_20261019.json) limits acquisition.
+2. Active market scope (local `requirements/MARKET_DATA_SCOPE_20261019.json`) limits acquisition.
 3. Newer scoped requirements supersede the relevant older request, preserving evidence.
 4. Live worker receipts and release manifests establish actual progress/delivery.
 5. Dated reports and test counts describe their recorded run only.
